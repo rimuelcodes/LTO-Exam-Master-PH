@@ -1,0 +1,6 @@
+{
+  "name": "LTO Exam Master PH",
+  "description": "Bilingual Philippine Land Transportation Office (LTO) Driver's License Reviewer and LTMS Exam Simulator covering TDC, Non-Professional, Professional, Add DL Code, CDE Renewal, and Philippine Road Signs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
