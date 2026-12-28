@@ -51,7 +51,8 @@ export function ExamResultsView({
   const isDual = language === 'dual';
 
   const sessionItems = useMemo(() => {
-    return result.questionIds
+    const uniqueIds = Array.from(new Set(result.questionIds));
+    return uniqueIds
       .map((id, index) => {
         const question = getQuestionById(id);
         if (!question) return null;
@@ -427,22 +428,10 @@ export function ExamResultsView({
                 <p className="font-display font-bold text-xs text-primary leading-snug">
                   {question.prompt.en}
                 </p>
-                <div className="grid grid-cols-2 gap-2 text-[11px]">
-                  <div
-                    className={`p-2 rounded border ${
-                      isCorrect
-                        ? 'bg-tertiary-fixed/25 border-tertiary/30'
-                        : 'bg-error-container/35 border-error/30'
-                    }`}
-                  >
-                    <span className="font-bold block">Your Answer:</span>
-                    <span>
-                      {userOpt ? `${userOpt.id}. ${userOpt.en}` : 'Unanswered'}
-                    </span>
-                  </div>
-                  <div className="p-2 rounded border bg-tertiary-fixed/25 border-tertiary/30">
+                {isCorrect ? (
+                  <div className="p-2 rounded border bg-tertiary-fixed/25 border-tertiary/30 text-[11px]">
                     <span className="font-bold text-tertiary block">
-                      Correct Answer:
+                      Your Answer (Correct):
                     </span>
                     <span>
                       {correctOpt
@@ -450,7 +439,28 @@ export function ExamResultsView({
                         : question.correctOptionId}
                     </span>
                   </div>
-                </div>
+                ) : (
+                  <div className="grid grid-cols-2 gap-2 text-[11px]">
+                    <div className="p-2 rounded border bg-error-container/35 border-error/30">
+                      <span className="font-bold text-error block">
+                        Your Answer:
+                      </span>
+                      <span>
+                        {userOpt ? `${userOpt.id}. ${userOpt.en}` : 'Unanswered'}
+                      </span>
+                    </div>
+                    <div className="p-2 rounded border bg-tertiary-fixed/25 border-tertiary/30">
+                      <span className="font-bold text-tertiary block">
+                        Correct Answer:
+                      </span>
+                      <span>
+                        {correctOpt
+                          ? `${correctOpt.id}. ${correctOpt.en}`
+                          : question.correctOptionId}
+                      </span>
+                    </div>
+                  </div>
+                )}
                 <p className="text-[11px] text-on-surface-variant leading-relaxed">
                   <strong className="text-primary">LTO Instructor Rationale:</strong>{' '}
                   {question.explanation.en}
@@ -952,34 +962,16 @@ export function ExamResultsView({
                           )}
                         </div>
 
-                        {/* Answer Comparison Grid */}
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                          <div
-                            className={`p-3.5 rounded-lg border ${
-                              isCorrect
-                                ? 'bg-tertiary-fixed/20 border-tertiary/30'
-                                : 'bg-error-container/30 border-error/30'
-                            }`}
-                          >
-                            <p
-                              className={`text-[11px] font-bold mb-1 ${
-                                isCorrect ? 'text-tertiary' : 'text-error'
-                              }`}
-                            >
-                              {isTl ? 'Iyong Sagot' : 'Your Answer'}
-                            </p>
-                            <p className="text-xs font-semibold text-on-surface leading-snug">
-                              {userOpt
-                                ? `${userOpt.id}. ${isTl ? userOpt.tl : userOpt.en}`
-                                : isTl
-                                ? 'Walang napiling sagot'
-                                : 'No option selected'}
-                            </p>
-                          </div>
-
+                        {/* Answer Display — single box when correct, comparison grid when missed */}
+                        {isCorrect ? (
                           <div className="p-3.5 rounded-lg border bg-tertiary-fixed/20 border-tertiary/30">
-                            <p className="text-[11px] font-bold text-tertiary mb-1">
-                              {isTl ? 'Tamang Sagot' : 'Correct Answer'}
+                            <p className="text-[11px] font-bold text-tertiary mb-1 inline-flex items-center gap-1">
+                              <CheckCircle2 className="w-3.5 h-3.5" />
+                              <span>
+                                {isTl
+                                  ? 'Iyong Sagot (Tama)'
+                                  : 'Your Answer (Correct)'}
+                              </span>
                             </p>
                             <p className="text-xs font-semibold text-on-surface leading-snug">
                               {correctOpt
@@ -987,7 +979,33 @@ export function ExamResultsView({
                                 : question.correctOptionId}
                             </p>
                           </div>
-                        </div>
+                        ) : (
+                          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div className="p-3.5 rounded-lg border bg-error-container/30 border-error/30">
+                              <p className="text-[11px] font-bold text-error mb-1">
+                                {isTl ? 'Iyong Sagot' : 'Your Answer'}
+                              </p>
+                              <p className="text-xs font-semibold text-on-surface leading-snug">
+                                {userOpt
+                                  ? `${userOpt.id}. ${isTl ? userOpt.tl : userOpt.en}`
+                                  : isTl
+                                  ? 'Walang napiling sagot'
+                                  : 'No option selected'}
+                              </p>
+                            </div>
+
+                            <div className="p-3.5 rounded-lg border bg-tertiary-fixed/20 border-tertiary/30">
+                              <p className="text-[11px] font-bold text-tertiary mb-1">
+                                {isTl ? 'Tamang Sagot' : 'Correct Answer'}
+                              </p>
+                              <p className="text-xs font-semibold text-on-surface leading-snug">
+                                {correctOpt
+                                  ? `${correctOpt.id}. ${isTl ? correctOpt.tl : correctOpt.en}`
+                                  : question.correctOptionId}
+                              </p>
+                            </div>
+                          </div>
+                        )}
 
                         {/* LTO Driving Instructor Explanation */}
                         <div className="rounded-lg bg-primary-fixed/25 border border-primary/15 p-4 space-y-2">
