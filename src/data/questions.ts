@@ -4,11 +4,12 @@ import { LTO_QUESTIONS_PART_1 } from './questionsPart1';
 import { LTO_QUESTIONS_PART_2 } from './questionsPart2';
 import { LTO_QUESTIONS_PART_3 } from './questionsPart3';
 import { LTO_QUESTIONS_PART_4 } from './questionsPart4';
+import { LTO_QUESTIONS_PART_5 } from './questionsPart5';
 
 /**
- * Unified, easily expandable LTO Bilingual Question Bank (127 unique items):
+ * Unified, easily expandable LTO Bilingual Question Bank (151 unique items):
  * - 33 Official PDF Core Questions (TDC-01..08, NPRO-01..08, ADD-01..06, PRO-01..06, CDE-01..05)
- * - 94 Supplementary Verified LTMS Questions (including visual road signs, hill parking, quiet zones & road courtesy)
+ * - 118 Supplementary Verified LTMS Questions (visual road signs, hill parking, quiet zones, licensing, sobriety & traffic laws)
  */
 export const LTO_QUESTIONS: Question[] = [
   ...PDF_CORE_QUESTIONS,
@@ -16,6 +17,7 @@ export const LTO_QUESTIONS: Question[] = [
   ...LTO_QUESTIONS_PART_2,
   ...LTO_QUESTIONS_PART_3,
   ...LTO_QUESTIONS_PART_4,
+  ...LTO_QUESTIONS_PART_5,
 ];
 
 export function getQuestionById(id: string): Question | undefined {

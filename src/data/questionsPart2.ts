@@ -553,13 +553,13 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       tl: 'RA 10913: Bawal hawakan ang cellphone habang nagmamaneho o nakahinto sa red light; ang GPS mount ay max 4 pulgada mula sa dashboard.',
     },
     prompt: {
-      en: 'Under RA 10913 (Anti-Distracted Driving Act), is a driver legally allowed to read or send a text message on a handheld phone while temporarily stopped at a red traffic light?',
-      tl: 'Sa ilalim ng RA 10913, legal bang pinapayagan ang drayber na magbasa o mag-text sa cellphone habang pansamantalang nakahinto sa pulang traffic light?',
+      en: 'If your vehicle is stopped at an intersection, in what color of traffic light can you compose text messages?',
+      tl: 'Kung nakahinto ang sasakyan sa interseksyon, sa anong kulay ng traffic light ka maaaring mag-text?',
     },
     options: [
-      { id: 'A', en: 'Yes, since wheels are not moving', tl: 'Oo, dahil hindi gumagalaw ang gulong' },
-      { id: 'B', en: 'No, banned even while stopped at red lights', tl: 'Hindi, bawal kahit nakahinto sa red light' },
-      { id: 'C', en: 'Yes, if under 10 seconds', tl: 'Oo, kung mababa sa 10 segundo' },
+      { id: 'A', en: 'Red light, while traffic is stopped', tl: 'Pulang ilaw, habang nakahinto' },
+      { id: 'B', en: 'None; texting is banned even while stopped', tl: 'Wala; bawal mag-text kahit nakahinto' },
+      { id: 'C', en: 'Yellow light, before turning green', tl: 'Dilaw na ilaw, bago mag-berde' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -601,13 +601,13 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       tl: 'Ang pagtanggi sa breath analyzer o sobriety test sa RA 10586 = AWTOMATIKONG pagkumpiska at pagkansela ng lisensya!',
     },
     prompt: {
-      en: 'Under RA 10586, what happens if a driver apprehended on probable cause of drunk driving refuses to take the mandatory alcohol breath analyzer test?',
-      tl: 'Sa ilalim ng RA 10586, ano ang parusa kung ang drayber na pinaghihinalaang lasing ay tumangging sumailalim sa alcohol breath analyzer test?',
+      en: 'What will happen if a driver suspected of drunk driving refuses to undergo mandatory testing?',
+      tl: 'Ano ang mangyayari kung ang drayber na pinaghihinalaang lasing ay tumanggi sa mandatory testing?',
     },
     options: [
-      { id: 'A', en: 'Released with a written reminder', tl: 'Papalayain na may paalala lamang' },
-      { id: 'B', en: 'Automatic license confiscation and revocation', tl: 'Awtomatikong kumpiska at kanselasyon ng lisensya' },
-      { id: 'C', en: '₱300 traffic citation ticket only', tl: '₱300 na tiket lamang' },
+      { id: 'A', en: 'Revocation of vehicle registration', tl: 'Pagkansela ng rehistro ng sasakyan' },
+      { id: 'B', en: 'License confiscation and automatic revocation', tl: 'Pagkumpiska at awtomatikong pagbawi ng lisensya' },
+      { id: 'C', en: 'Suspension of license for two years', tl: 'Suspensyon ng lisensya nang 2 taon' },
     ],
     correctOptionId: 'B',
     explanation: {

@@ -79,36 +79,14 @@ export function RoadSignVisual({ visualId, className = 'w-36 h-36' }: RoadSignVi
 
     case 'give-way':
       return (
-        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="Give Way / Yield Regulatory Sign">
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="Give Way / Yield Regulatory Sign (Blank Inverted Red Triangle)">
           <polygon
             points="10,16 110,16 60,106"
             fill="#FFFFFF"
             stroke="#D31E25"
-            strokeWidth="12"
+            strokeWidth="13"
             strokeLinejoin="round"
           />
-          <text
-            x="60"
-            y="44"
-            textAnchor="middle"
-            fill="#181C1E"
-            fontSize="14"
-            fontWeight="800"
-            fontFamily="Plus Jakarta Sans, sans-serif"
-          >
-            GIVE
-          </text>
-          <text
-            x="60"
-            y="61"
-            textAnchor="middle"
-            fill="#181C1E"
-            fontSize="14"
-            fontWeight="800"
-            fontFamily="Plus Jakarta Sans, sans-serif"
-          >
-            WAY
-          </text>
         </svg>
       );
 

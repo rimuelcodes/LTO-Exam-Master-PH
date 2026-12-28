@@ -98,17 +98,17 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
     dpwhCode: 'R1-2',
     lawCitation: 'RA 4136 Sec. 42(c)',
     ruleOfThumb: {
-      en: 'Inverted Red-Bordered Triangle = Give Way / Yield to priority traffic.',
-      tl: 'Baliktad na Tatsulok na may Pulang Gilid = Magbigay-Daan (Give Way / Yield).',
+      en: 'Blank Upside-Down Red Triangle = Give Way / Yield the right of way.',
+      tl: 'Baliktad na Pulang Tatsulok (walang teksto) = Magbigay-Daan (Yield).',
     },
     visualId: 'give-way',
     visualCaption: {
-      en: 'Inverted Triangle Priority Sign (R1-2)',
+      en: 'Upside-Down Triangle Priority Sign (R1-2)',
       tl: 'Baliktad na Tatsulok na Priority Sign (R1-2)',
     },
     prompt: {
-      en: 'What does an inverted triangular sign with a red border and white background instruct you to do?',
-      tl: 'Ano ang iniuutos ng baliktad na tatsulok na senyas na may pulang gilid at puting gitna?',
+      en: 'What does an upside-down red-bordered triangle sign with no text inside instruct you to do?',
+      tl: 'Ano ang iniuutos ng baliktad na tatsulok na senyas na may pulang gilid at walang nakasulat sa loob?',
     },
     options: [
       { id: 'A', en: 'Maintain speed; you have priority', tl: 'Panatilihin ang bilis; ikaw ang mauuna' },
