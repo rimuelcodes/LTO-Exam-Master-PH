@@ -8,9 +8,9 @@ A bilingual (**English / Tagalog**) single-page web application for reviewing an
 
 | Exam Case / Module | Official LTO Items | Time Limit | Passing Score | Core Question Set |
 | --- | --- | --- | --- | --- |
-| **Module 1: TDC (Student Permit)** | 30 items (Driving School) | 60 mins | 80% (24/30) | `TDC-01` to `TDC-08` (8 Core) |
-| **Module 2: Non-Professional DL** | 40 items (LTO Automated) | 60 mins | 75% (30/40) | `NPRO-01` to `NPRO-08` (8 Core) |
-| **Module 3: Add DL Code (2W → 4W / B → A / B → C)** | 30–40 items (Code-specific) | 60 mins | 75% | `ADD-01` to `ADD-06` (6 Core) |
+| **Module 1: TDC (Student Permit)** | 60 items (Driving School) | 60 mins | 80% (48/60) | `TDC-01` to `TDC-08` (8 Core) |
+| **Module 2: Non-Professional DL** | 60 items (LTO Automated) | 60 mins | 75% (45/60) | `NPRO-01` to `NPRO-08` (8 Core) |
+| **Module 3: Add DL Code (2W → 4W / B → A / B → C)** | 60 items (All DL Codes) | 60 mins | 75% (45/60) | `ADD-01` to `ADD-06` (6 Core) |
 | **Module 4: Professional DL (PUV / Heavy)** | 60 items (LTO Automated) | 60 mins | 75% (45/60) | `PRO-01` to `PRO-06` (6 Core) |
 | **Module 5: CDE License Renewal** | 25 items (LTMS Portal) | Untimed | 50% (13/25) | `CDE-01` to `CDE-05` (5 Core) |
 

@@ -128,10 +128,10 @@ export function ExamConfigView({
   };
 
   const trackTabs: { id: ExamCategory; en: string; tl: string }[] = [
-    { id: 'tdc', en: 'TDC (30)', tl: 'TDC (30)' },
-    { id: 'non-prof', en: 'Non-Prof (40)', tl: 'Non-Prof (40)' },
+    { id: 'tdc', en: 'TDC (60)', tl: 'TDC (60)' },
+    { id: 'non-prof', en: 'Non-Prof (60)', tl: 'Non-Prof (60)' },
     { id: 'prof', en: 'Prof (60)', tl: 'Prof (60)' },
-    { id: 'add-code', en: 'Add DL Code', tl: 'Add DL Code' },
+    { id: 'add-code', en: 'Add DL Code (60)', tl: 'Add DL Code (60)' },
     { id: 'cde', en: 'CDE Renewal (25)', tl: 'CDE Renewal (25)' },
   ];
 

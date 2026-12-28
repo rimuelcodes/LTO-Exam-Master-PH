@@ -340,8 +340,8 @@ export function DashboardView({
                   </p>
                   <p className="text-xs text-on-surface-variant mt-1 leading-relaxed">
                     {isTl
-                      ? '24/30 (80% TDC), 30/40 (75% Non-Pro), 45/60 (75% Pro), at 13/25 (50% Untimed CDE Renewal).'
-                      : '24/30 (80% TDC), 30/40 (75% Non-Pro), 45/60 (75% Pro), and 13/25 (50% Untimed CDE Renewal).'}
+                      ? '48/60 (80% TDC), 45/60 (75% Non-Pro, Pro at Add DL Code), at 13/25 (50% Untimed CDE Renewal).'
+                      : '48/60 (80% TDC), 45/60 (75% Non-Pro, Pro & Add DL Code), and 13/25 (50% Untimed CDE Renewal).'}
                   </p>
                 </div>
               </div>
