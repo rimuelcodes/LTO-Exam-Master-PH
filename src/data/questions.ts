@@ -3,17 +3,19 @@ import { PDF_CORE_QUESTIONS } from './pdfQuestionBank';
 import { LTO_QUESTIONS_PART_1 } from './questionsPart1';
 import { LTO_QUESTIONS_PART_2 } from './questionsPart2';
 import { LTO_QUESTIONS_PART_3 } from './questionsPart3';
+import { LTO_QUESTIONS_PART_4 } from './questionsPart4';
 
 /**
- * Unified, easily expandable LTO Bilingual Question Bank (103 unique items):
+ * Unified, easily expandable LTO Bilingual Question Bank (127 unique items):
  * - 33 Official PDF Core Questions (TDC-01..08, NPRO-01..08, ADD-01..06, PRO-01..06, CDE-01..05)
- * - 70 Supplementary Verified LTMS Questions so full 25/30/40/60-item exams run with zero duplicates.
+ * - 94 Supplementary Verified LTMS Questions (including visual road signs, hill parking, quiet zones & road courtesy)
  */
 export const LTO_QUESTIONS: Question[] = [
   ...PDF_CORE_QUESTIONS,
   ...LTO_QUESTIONS_PART_1,
   ...LTO_QUESTIONS_PART_2,
   ...LTO_QUESTIONS_PART_3,
+  ...LTO_QUESTIONS_PART_4,
 ];
 
 export function getQuestionById(id: string): Question | undefined {

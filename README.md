@@ -24,8 +24,8 @@ A bilingual (**English / Tagalog**) single-page web application for reviewing an
   - **LTO Simulation Mode**: Official countdown timer (or untimed for CDE Renewal), full Question Navigator Grid with **Flagged** status, keyboard shortcuts (`A–D` / `1–4`, `←` / `→`), and answers withheld until submission.
   - **Add DL Code Configurator**: Tailored tracks for `2-Wheels → 4-Wheels (A/A1 → B/B1/B2)`, `4-Wheels → 2-Wheels (B → A/A1, 400cc rule)`, and `Light → Heavy Vehicles (B → C/D/E)`.
 - **Seamless Bilingual Support (`EN` / `TL` / `EN+TL`)**: Toggle between English, Tagalog, or Dual Bilingual mode mid-exam without losing answers or timer progress, plus built-in Web Speech API Read Aloud support.
-- **103 Verified Bilingual Questions**: Includes all 33 curated Official PDF Core Questions (`TDC-01` through `CDE-05`) plus 70 supplementary LTMS questions so full 25/30/40/60-item exams run with zero duplicates.
-- **20 Inline SVG Philippine Road Signs & Scenarios**: Zero external image dependencies — covers DPWH/LTO regulatory, warning, informative signs, pavement markings, 4-way intersections, rotondas, and heavy truck "No-Zone" blind spots.
+- **127 Verified Bilingual Questions**: Includes all 33 curated Official PDF Core Questions (`TDC-01` through `CDE-05`) plus 94 supplementary LTMS questions covering traffic signs, hill/curb parking, hospitals, churches, school zones, processions, floods, and road courtesy.
+- **36 Inline SVG Philippine Road Signs & Scenarios**: Zero external image dependencies — covers DPWH/LTO regulatory, warning, informative signs, pavement markings, 4-way intersections, rotondas, uphill/downhill curb parking diagrams, and heavy truck "No-Zone" blind spots.
 - **Achievements & Competency Badges**: Tracks 8 badges automatically from local exam history (*First Mile Completed*, *Perfect Score*, *Consistent Reviewer*, *Road Sign Expert*, *LTMS Kiosk Ready*, *Traffic Law Scholar*, *Multi-Code Master*, and *Sharp Navigator*).
 - **Printable PDF Exam Result Summary**: Export any completed session as a formatted, multi-page-safe printable PDF document using the browser's native print dialog (`window.print()`), or download a plain-text `.txt` summary.
 - **100% Local Storage Persistence**: Exam history, bookmarks, language preference, and examinee profile persist directly in browser `localStorage` with zero external backend required.
@@ -70,7 +70,7 @@ npm run build
 Questions are stored as clean, typed bilingual arrays under `src/data/`:
 
 - `src/data/pdfQuestionBank.ts` — 33 Official Core Module questions (`TDC`, `NPRO`, `ADD`, `PRO`, `CDE`)
-- `src/data/questionsPart1.ts`, `questionsPart2.ts`, `questionsPart3.ts` — Supplementary LTMS questions
+- `src/data/questionsPart1.ts`, `questionsPart2.ts`, `questionsPart3.ts`, `questionsPart4.ts` — Supplementary LTMS, visual road signs, hill parking & road courtesy questions
 - `src/data/questions.ts` — Unified `LTO_QUESTIONS` registry and duplicate-free `buildExamDeck` generator
 
 To add new questions, append a `Question` object containing `id`, `categories`, `domain`, `lawCitation`, `ruleOfThumb`, `prompt` (`en`/`tl`), `options` (`A`–`D` in `en`/`tl`), `correctOptionId`, and `explanation` (`en`/`tl`).

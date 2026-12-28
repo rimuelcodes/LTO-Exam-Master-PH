@@ -216,11 +216,15 @@ export function StudyGuideView({
               <div className="flex flex-wrap items-center gap-1.5">
                 {(
                   [
-                    { id: 'all', en: 'All (20)', tl: 'Lahat (20)' },
+                    {
+                      id: 'all',
+                      en: `All (${ROAD_SIGNS_CATALOG.length})`,
+                      tl: `Lahat (${ROAD_SIGNS_CATALOG.length})`,
+                    },
                     { id: 'regulatory', en: 'Regulatory', tl: 'Regulatory' },
                     { id: 'warning', en: 'Warning', tl: 'Warning' },
                     { id: 'informative', en: 'Informative', tl: 'Informative' },
-                    { id: 'markings', en: 'Lines & Intersections', tl: 'Guhit at Daan' },
+                    { id: 'markings', en: 'Lines & Scenarios', tl: 'Guhit at Sitwasyon' },
                   ] as const
                 ).map((g) => (
                   <button

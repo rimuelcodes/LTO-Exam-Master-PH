@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import type { ExamCategory, LanguageMode } from '../types';
 import { OFFICIAL_EXAM_REFERENCE_TABLE } from '../data/examCatalog';
+import { LTO_QUESTIONS } from '../data/questions';
 import { LtoEmblemSvg, RoadSignVisual } from './RoadSignSvg';
 
 interface LandingViewProps {
@@ -272,8 +273,8 @@ export function LandingView({
                   </p>
                   <h2 className="font-display font-bold text-lg text-white mt-0.5">
                     {isTl
-                      ? '5 Modules · 103 Verified Items'
-                      : '5 Exam Modules · 103 Verified Items'}
+                      ? `5 Modules · ${LTO_QUESTIONS.length} Verified Items`
+                      : `5 Exam Modules · ${LTO_QUESTIONS.length} Verified Items`}
                   </h2>
                 </div>
                 <ShieldCheck className="w-6 h-6 text-secondary-container shrink-0" />

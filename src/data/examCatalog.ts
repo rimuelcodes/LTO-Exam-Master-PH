@@ -363,6 +363,72 @@ export const ROAD_SIGNS_CATALOG: RoadSignCatalogItem[] = [
     penaltyNote: { en: 'Hazard lights do NOT exempt illegal parking', tl: 'Hindi dahilan ang hazard lights sa maling pagparada' },
   },
   {
+    id: 'no-stopping',
+    dpwhCode: 'R5-4',
+    group: 'regulatory',
+    name: { en: 'No Stopping Anytime', tl: 'Bawal Huminto Kailanman' },
+    meaning: {
+      en: 'Stricter than No Parking — prohibits even brief passenger drop-off or pick-up unless obeying traffic signals or enforcers.',
+      tl: 'Mas mahigpit kaysa No Parking — bawal huminto kahit saglit na pagbaba o pagsakay ng pasahero.',
+    },
+    penaltyNote: { en: 'JAO 2014-01: Obstruction / Disregarding Sign', tl: 'JAO 2014-01: Obstruction / Pagsuway sa Senyas' },
+  },
+  {
+    id: 'no-left-turn',
+    dpwhCode: 'R3-13',
+    group: 'regulatory',
+    name: { en: 'No Left Turn', tl: 'Bawal Lumiko Pakaliwa' },
+    meaning: {
+      en: 'Left turns are strictly prohibited at this junction. Proceed straight to a permitted turn or U-turn slot.',
+      tl: 'Mahigpit na ipinagbabawal ang pagliko pakaliwa rito. Dumiretso sa pinapayagang likuan o U-turn slot.',
+    },
+    penaltyNote: { en: 'Also prohibits U-turns unless signed otherwise', tl: 'Karaniwang bawal din ang U-turn rito' },
+  },
+  {
+    id: 'no-right-turn',
+    dpwhCode: 'R3-14',
+    group: 'regulatory',
+    name: { en: 'No Right Turn', tl: 'Bawal Lumiko Pakanan' },
+    meaning: {
+      en: 'Prohibits turning right into the intersecting roadway even when the traffic signal is green.',
+      tl: 'Ipinagbabawal ang pagliko pakanan sa kalyeng iyon kahit berde ang traffic light.',
+    },
+    penaltyNote: { en: 'Often protects opposing one-way streets', tl: 'Kadalasang nagbabantay sa pasalubong na one-way' },
+  },
+  {
+    id: 'no-blowing-horn',
+    dpwhCode: 'R2-8',
+    group: 'regulatory',
+    name: { en: 'No Blowing of Horns (Quiet Zone)', tl: 'Bawal Bumusina (Tahimik na Lugar)' },
+    meaning: {
+      en: 'Strictly prohibits honking near hospitals, churches, schools, and quiet zones unless averting an imminent collision.',
+      tl: 'Bawal bumusina malapit sa ospital, simbahan, at paaralan maliban kung iiwas sa tiyak na aksidente.',
+    },
+    penaltyNote: { en: 'Observe silence in hospitals & churches', tl: 'Panatilihin ang katahimikan sa ospital at simbahan' },
+  },
+  {
+    id: 'one-way-right',
+    dpwhCode: 'R2-1',
+    group: 'regulatory',
+    name: { en: 'One-Way Traffic', tl: 'One-Way na Daan' },
+    meaning: {
+      en: 'Traffic moves strictly in the direction of the arrow. Entering against the arrow is illegal counterflow.',
+      tl: 'Isang direksyon lamang ang daloy ng trapiko ayon sa palaso. Bawal pumasok nang pasalubong.',
+    },
+    penaltyNote: { en: 'Counterflow is a grave reckless driving violation', tl: 'Mabigat na paglabag ang counterflow' },
+  },
+  {
+    id: 'keep-right',
+    dpwhCode: 'R2-3',
+    group: 'regulatory',
+    name: { en: 'Keep Right (Mandatory)', tl: 'Manatili sa Kanan (Mandatory)' },
+    meaning: {
+      en: 'Mandatory blue circular sign requiring all vehicles to pass strictly to the right of the center island or divider.',
+      tl: 'Mandatory na senyas na nag-uutos na dumaan lamang sa kanang bahagi ng traffic island o harang.',
+    },
+    penaltyNote: { en: 'Blue circle = mandatory regulatory instruction', tl: 'Asul na bilog = sapilitang utos sa daan' },
+  },
+  {
     id: 'speed-limit-60',
     dpwhCode: 'R4-1',
     group: 'regulatory',
@@ -429,6 +495,72 @@ export const ROAD_SIGNS_CATALOG: RoadSignCatalogItem[] = [
     penaltyNote: { en: 'Do not overtake within blind curves', tl: 'Bawal mag-overtake sa kurbada' },
   },
   {
+    id: 'winding-road',
+    dpwhCode: 'W1-5',
+    group: 'warning',
+    name: { en: 'Winding Road Ahead', tl: 'Pasikot-sikot na Kalsada sa Unahan' },
+    meaning: {
+      en: 'Series of three or more reverse curves ahead. Slow down before entering, stay in lane, and never overtake.',
+      tl: 'Sunod-sunod na kurbada sa unahan. Magpabagal bago pumasok, manatili sa sariling linya, at huwag mag-overtake.',
+    },
+    penaltyNote: { en: 'Common on mountain passes & provincial roads', tl: 'Karaniwan sa bulubunduking highway' },
+  },
+  {
+    id: 'road-narrows',
+    dpwhCode: 'W4-1',
+    group: 'warning',
+    name: { en: 'Road Narrows Ahead', tl: 'Kumikitid ang Kalsada sa Unahan' },
+    meaning: {
+      en: 'Roadway width decreases ahead (narrow bridge or bottleneck). Slow down, merge carefully, and do not overtake.',
+      tl: 'Kumikitid ang lapad ng kalsada sa unahan. Magpabagal, mag-merge nang maayos, at bawal mag-overtake.',
+    },
+    penaltyNote: { en: 'Watch for oncoming vehicles in narrow bridges', tl: 'Bantayan ang kasalubong sa makitid na tulay' },
+  },
+  {
+    id: 'two-way-traffic',
+    dpwhCode: 'W5-6',
+    group: 'warning',
+    name: { en: 'Two-Way Traffic Ahead', tl: 'Two-Way Traffic sa Unahan' },
+    meaning: {
+      en: 'One-way or divided roadway is ending; expect oncoming traffic in the opposing lane and keep strictly right.',
+      tl: 'Matatapos na ang one-way o divided road; asahan ang kasalubong na sasakyan at manatili sa kanan.',
+    },
+    penaltyNote: { en: 'Stay inside the right-hand lane immediately', tl: 'Lumipat agad sa kanang linya' },
+  },
+  {
+    id: 'falling-rocks',
+    dpwhCode: 'W5-4',
+    group: 'warning',
+    name: { en: 'Falling Rocks / Landslide Zone', tl: 'Bumabagsak na Bato / Landslide' },
+    meaning: {
+      en: 'Watch for fallen rocks or debris on the roadway and never stop or park beneath cliffs, especially during rain.',
+      tl: 'Maging alerto sa mga bato o guho sa kalsada at huwag huminto o pumarada sa ilalim ng bangin.',
+    },
+    penaltyNote: { en: 'Extra caution during monsoon rains', tl: 'Dobleng pag-iingat kapag umuulan' },
+  },
+  {
+    id: 'steep-descent',
+    dpwhCode: 'W5-2',
+    group: 'warning',
+    name: { en: 'Steep Descent Ahead', tl: 'Matarik na Lusong sa Unahan' },
+    meaning: {
+      en: 'Long steep downhill grade ahead. Downshift to a lower gear BEFORE descending to use engine braking and avoid brake fade.',
+      tl: 'Matarik na pababang daan sa unahan. Magbaba ng gear BAGO lumusong upang gamitin ang engine braking.',
+    },
+    penaltyNote: { en: 'Never coast downhill in Neutral', tl: 'Huwag kailanman mag-Neutral sa pababa' },
+  },
+  {
+    id: 'road-works',
+    dpwhCode: 'W7-1',
+    group: 'warning',
+    name: { en: 'Road Works / Men at Work', tl: 'May Ginagawang Kalsada' },
+    meaning: {
+      en: 'Active road construction or maintenance ahead. Slow down, obey flagmen and cones, and watch for workers.',
+      tl: 'May ginagawa o inaayos na kalsada sa unahan. Magpabagal, sundin ang flagman, at mag-ingat sa mga manggagawa.',
+    },
+    penaltyNote: { en: 'Obey temporary work-zone speed limits', tl: 'Sundin ang pansamantalang speed limit' },
+  },
+  {
     id: 'railroad-crossing',
     dpwhCode: 'W6-4',
     group: 'warning',
@@ -460,6 +592,17 @@ export const ROAD_SIGNS_CATALOG: RoadSignCatalogItem[] = [
       tl: 'May malapit na ospital. Iwasan ang pagbusina at agad na magbigay-daan sa ambulansya.',
     },
     penaltyNote: { en: 'Quiet zone — no unnecessary horn use', tl: 'Tahimik na lugar — iwasan ang pagbusina' },
+  },
+  {
+    id: 'church-zone',
+    dpwhCode: 'G4-5',
+    group: 'informative',
+    name: { en: 'Church / Place of Worship', tl: 'Simbahan / Bahay-Sambahan' },
+    meaning: {
+      en: 'Indicates proximity to a church or house of worship. Slow down, avoid honking, and yield to crossing worshippers.',
+      tl: 'May malapit na simbahan o bahay-sambahan. Magpabagal, huwag bumusina, at magbigay-daan sa mga nagsisimba.',
+    },
+    penaltyNote: { en: 'Quiet & high-pedestrian courtesy zone', tl: 'Tahimik na lugar — mag-ingat sa matatanda at bata' },
   },
   {
     id: 'expressway-start',
@@ -515,6 +658,39 @@ export const ROAD_SIGNS_CATALOG: RoadSignCatalogItem[] = [
       tl: 'Malaki ang blind spot ng trak sa harap, likod, at lalo na sa buong kanang gilid nito.',
     },
     penaltyNote: { en: 'If you cannot see the truck’s mirrors, the driver cannot see you', tl: 'Kung hindi mo nakikita ang salamin ng trak, hindi ka nakikita ng drayber' },
+  },
+  {
+    id: 'parking-uphill-curb',
+    dpwhCode: 'PK-01',
+    group: 'markings',
+    name: { en: 'Parking Uphill WITH a Curb', tl: 'Pagparada nang Pa-ahon na MAY Bangketa' },
+    meaning: {
+      en: 'Turn front wheels AWAY from the curb (to the LEFT — "Up, Up, and Away!"), engage handbrake, and shift to 1st/Park gear.',
+      tl: 'Ipaling ang gulong sa harap PALAYO sa bangketa (PAKALIWA), ihila ang handbrake, at ilagay sa 1st o Park gear.',
+    },
+    penaltyNote: { en: 'Tire wedges against curb if brakes fail', tl: 'Sasandal ang gulong sa bangketa kung aatras' },
+  },
+  {
+    id: 'parking-downhill-curb',
+    dpwhCode: 'PK-02',
+    group: 'markings',
+    name: { en: 'Parking Downhill WITH a Curb', tl: 'Pagparada nang Pa-lusong na MAY Bangketa' },
+    meaning: {
+      en: 'Turn front wheels TOWARD the curb (to the RIGHT), engage handbrake firmly, and shift into Reverse (MT) or Park (AT).',
+      tl: 'Ipaling ang gulong sa harap PAPUNTA sa bangketa (PAKANAN), ihila ang handbrake, at ilagay sa Reverse o Park.',
+    },
+    penaltyNote: { en: 'Curb stops forward roll into traffic', tl: 'Pipigilan ng bangketa ang pag-usad pasulong' },
+  },
+  {
+    id: 'parking-no-curb',
+    dpwhCode: 'PK-03',
+    group: 'markings',
+    name: { en: 'Hill Parking WITHOUT a Curb', tl: 'Pagparada sa Matarik nang WALANG Bangketa' },
+    meaning: {
+      en: 'Whether uphill OR downhill with NO curb, always turn front wheels TOWARD the right shoulder so the vehicle rolls off the road.',
+      tl: 'Pa-ahon man o pa-lusong na WALANG bangketa, laging ipaling ang gulong PAKANAN patungo sa gilid ng daan.',
+    },
+    penaltyNote: { en: 'Prevents runaway car from swinging into traffic', tl: 'Iiwas na pumasok ang sasakyan sa gitna ng trapiko' },
   },
 ];
 

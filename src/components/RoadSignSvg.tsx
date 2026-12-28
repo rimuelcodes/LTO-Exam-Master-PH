@@ -441,5 +441,349 @@ export function RoadSignVisual({ visualId, className = 'w-36 h-36' }: RoadSignVi
           <text x="130" y="14" textAnchor="middle" fill="#FFFFFF" fontSize="9" fontWeight="700">DOUBLE SOLID YELLOW LINES</text>
         </svg>
       );
+
+    case 'no-stopping':
+      return (
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="No Stopping Anytime Regulatory Sign R5-4">
+          <circle cx="60" cy="60" r="52" fill="#004B87" stroke="#D31E25" strokeWidth="10" />
+          <line x1="25" y1="25" x2="95" y2="95" stroke="#D31E25" strokeWidth="10" strokeLinecap="round" />
+          <line x1="95" y1="25" x2="25" y2="95" stroke="#D31E25" strokeWidth="10" strokeLinecap="round" />
+        </svg>
+      );
+
+    case 'no-left-turn':
+      return (
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="No Left Turn Regulatory Sign R3-13">
+          <circle cx="60" cy="60" r="52" fill="#FFFFFF" stroke="#D31E25" strokeWidth="10" />
+          <path
+            d="M72 88V58C72 50 66 45 58 45H42"
+            fill="none"
+            stroke="#181C1E"
+            strokeWidth="8.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <polygon points="46,33 28,45 46,57" fill="#181C1E" />
+          <line x1="25" y1="25" x2="95" y2="95" stroke="#D31E25" strokeWidth="9" strokeLinecap="round" />
+        </svg>
+      );
+
+    case 'no-right-turn':
+      return (
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="No Right Turn Regulatory Sign R3-14">
+          <circle cx="60" cy="60" r="52" fill="#FFFFFF" stroke="#D31E25" strokeWidth="10" />
+          <path
+            d="M48 88V58C48 50 54 45 62 45H78"
+            fill="none"
+            stroke="#181C1E"
+            strokeWidth="8.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <polygon points="74,33 92,45 74,57" fill="#181C1E" />
+          <line x1="25" y1="25" x2="95" y2="95" stroke="#D31E25" strokeWidth="9" strokeLinecap="round" />
+        </svg>
+      );
+
+    case 'no-blowing-horn':
+      return (
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="No Blowing of Horns Regulatory Sign R2-8">
+          <circle cx="60" cy="60" r="52" fill="#FFFFFF" stroke="#D31E25" strokeWidth="10" />
+          {/* Classic Bugle / Horn Silhouette */}
+          <path
+            d="M32 62C32 58 36 56 42 56H54L80 42V78L54 64H42C36 64 32 64 32 62Z"
+            fill="#181C1E"
+          />
+          <circle cx="33" cy="60" r="6" fill="#181C1E" />
+          <path
+            d="M48 64C48 72 56 76 63 72"
+            fill="none"
+            stroke="#181C1E"
+            strokeWidth="4.5"
+            strokeLinecap="round"
+          />
+          <line x1="25" y1="25" x2="95" y2="95" stroke="#D31E25" strokeWidth="9" strokeLinecap="round" />
+        </svg>
+      );
+
+    case 'one-way-right':
+      return (
+        <svg viewBox="0 0 160 90" className="w-full max-w-[190px] h-auto" role="img" aria-label="One Way Street Sign R2-1">
+          <rect x="4" y="10" width="152" height="70" rx="8" fill="#181C1E" stroke="#FFFFFF" strokeWidth="3" />
+          <rect x="8" y="14" width="144" height="62" rx="5" fill="none" stroke="#FFFFFF" strokeWidth="2" />
+          <polygon points="22,36 106,36 106,24 140,45 106,66 106,54 22,54" fill="#FFFFFF" />
+          <text
+            x="68"
+            y="49"
+            textAnchor="middle"
+            fill="#181C1E"
+            fontSize="12"
+            fontWeight="800"
+            fontFamily="Plus Jakarta Sans, sans-serif"
+            letterSpacing="0.8"
+          >
+            ONE WAY
+          </text>
+        </svg>
+      );
+
+    case 'keep-right':
+      return (
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="Keep Right Mandatory Sign R2-3">
+          <circle cx="60" cy="60" r="52" fill="#004B87" stroke="#FFFFFF" strokeWidth="4" />
+          <circle cx="60" cy="60" r="46" fill="none" stroke="#FFFFFF" strokeWidth="2.5" />
+          <path
+            d="M40 36L76 72"
+            stroke="#FFFFFF"
+            strokeWidth="10"
+            strokeLinecap="round"
+          />
+          <polygon points="84,80 82,56 60,78" fill="#FFFFFF" />
+        </svg>
+      );
+
+    case 'road-narrows':
+      return (
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="Road Narrows Ahead Warning Sign W4-1">
+          <polygon
+            points="60,10 112,102 8,102"
+            fill="#FDBE50"
+            stroke="#D31E25"
+            strokeWidth="9"
+            strokeLinejoin="round"
+          />
+          <path d="M40 92V72L50 56V40" fill="none" stroke="#181C1E" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M80 92V72L70 56V40" fill="none" stroke="#181C1E" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      );
+
+    case 'two-way-traffic':
+      return (
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="Two-Way Traffic Ahead Warning Sign W5-6">
+          <polygon
+            points="60,10 112,102 8,102"
+            fill="#FDBE50"
+            stroke="#D31E25"
+            strokeWidth="9"
+            strokeLinejoin="round"
+          />
+          {/* Down arrow (left) */}
+          <line x1="47" y1="48" x2="47" y2="82" stroke="#181C1E" strokeWidth="6" strokeLinecap="round" />
+          <polygon points="38,76 56,76 47,91" fill="#181C1E" />
+          {/* Up arrow (right) */}
+          <line x1="73" y1="88" x2="73" y2="54" stroke="#181C1E" strokeWidth="6" strokeLinecap="round" />
+          <polygon points="64,60 82,60 73,45" fill="#181C1E" />
+        </svg>
+      );
+
+    case 'winding-road':
+      return (
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="Winding Road Ahead Warning Sign W1-5">
+          <polygon
+            points="60,10 112,102 8,102"
+            fill="#FDBE50"
+            stroke="#D31E25"
+            strokeWidth="9"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M52 92C52 80 70 80 70 70C70 60 50 60 50 50C50 44 58 41 62 39"
+            fill="none"
+            stroke="#181C1E"
+            strokeWidth="6.5"
+            strokeLinecap="round"
+          />
+          <polygon points="55,34 71,36 62,48" fill="#181C1E" />
+        </svg>
+      );
+
+    case 'falling-rocks':
+      return (
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="Falling Rocks Warning Sign W5-4">
+          <polygon
+            points="60,10 112,102 8,102"
+            fill="#FDBE50"
+            stroke="#D31E25"
+            strokeWidth="9"
+            strokeLinejoin="round"
+          />
+          {/* Cliff face on right */}
+          <polygon points="88,92 66,92 72,56 80,46 88,92" fill="#181C1E" />
+          {/* Falling rocks */}
+          <circle cx="58" cy="56" r="4.5" fill="#181C1E" />
+          <polygon points="48,70 56,67 59,75 50,77" fill="#181C1E" />
+          <circle cx="42" cy="85" r="5" fill="#181C1E" />
+          <circle cx="57" cy="88" r="4" fill="#181C1E" />
+        </svg>
+      );
+
+    case 'steep-descent':
+      return (
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="Steep Descent Ahead Warning Sign W5-2">
+          <polygon
+            points="60,10 112,102 8,102"
+            fill="#FDBE50"
+            stroke="#D31E25"
+            strokeWidth="9"
+            strokeLinejoin="round"
+          />
+          {/* Slope wedge */}
+          <polygon points="30,66 90,92 30,92" fill="#181C1E" />
+          {/* Descending car */}
+          <g transform="rotate(23 60 64)">
+            <rect x="46" y="54" width="24" height="10" rx="2.5" fill="#181C1E" />
+            <path d="M50 54L53 47H63L66 54Z" fill="#181C1E" />
+            <circle cx="51" cy="65" r="3" fill="#181C1E" />
+            <circle cx="65" cy="65" r="3" fill="#181C1E" />
+          </g>
+          <text x="45" y="88" fill="#FDBE50" fontSize="11" fontWeight="800" fontFamily="Plus Jakarta Sans, sans-serif">
+            10%
+          </text>
+        </svg>
+      );
+
+    case 'road-works':
+      return (
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="Road Works Ahead Warning Sign W7-1">
+          <polygon
+            points="60,10 112,102 8,102"
+            fill="#FDBE50"
+            stroke="#D31E25"
+            strokeWidth="9"
+            strokeLinejoin="round"
+          />
+          {/* Worker silhouette with shovel */}
+          <circle cx="54" cy="48" r="5.5" fill="#181C1E" />
+          <path d="M54 54L48 70L43 88M50 68L59 88M52 58L66 66L74 84" stroke="#181C1E" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+          {/* Dirt pile */}
+          <path d="M64 90C68 78 80 78 85 90Z" fill="#181C1E" />
+        </svg>
+      );
+
+    case 'church-zone':
+      return (
+        <svg viewBox="0 0 120 120" className={className} role="img" aria-label="Church Quiet Zone Informative Sign G4-5">
+          <rect x="10" y="10" width="100" height="100" rx="12" fill="#004B87" stroke="#FFFFFF" strokeWidth="4" />
+          <rect x="15" y="15" width="90" height="90" rx="8" fill="none" stroke="#FFFFFF" strokeWidth="2.5" />
+          {/* Cross */}
+          <line x1="60" y1="24" x2="60" y2="42" stroke="#FFFFFF" strokeWidth="4.5" strokeLinecap="round" />
+          <line x1="53" y1="31" x2="67" y2="31" stroke="#FFFFFF" strokeWidth="4.5" strokeLinecap="round" />
+          {/* Church Facade */}
+          <polygon points="60,42 86,62 34,62" fill="#FFFFFF" />
+          <rect x="38" y="61" width="44" height="31" fill="#FFFFFF" />
+          {/* Arch Door */}
+          <path d="M53 92V76C53 71.5 67 71.5 67 76V92Z" fill="#004B87" />
+        </svg>
+      );
+
+    case 'parking-uphill-curb':
+      return (
+        <svg viewBox="0 0 260 150" className="w-full max-w-[290px] h-auto" role="img" aria-label="Parking Uphill With a Curb Scenario Diagram">
+          <rect width="260" height="150" rx="10" fill="#3B424C" />
+          {/* Road center dashed line */}
+          <line x1="78" y1="0" x2="78" y2="150" stroke="#FDBE50" strokeWidth="2" strokeDasharray="8 6" opacity="0.7" />
+          {/* Right Curb & Sidewalk */}
+          <rect x="190" y="0" width="12" height="150" fill="#C4C6CF" />
+          <rect x="202" y="0" width="58" height="150" fill="#E5E8EB" />
+          <text x="231" y="75" textAnchor="middle" fill="#44474E" fontSize="9.5" fontWeight="800" transform="rotate(90 231 75)">
+            CONCRETE CURB
+          </text>
+          {/* Uphill Grade Indicator */}
+          <path d="M24 114L52 46" stroke="#FDBE50" strokeWidth="3.5" strokeLinecap="round" />
+          <polygon points="44,48 56,36 57,53" fill="#FDBE50" />
+          <text x="38" y="132" textAnchor="middle" fill="#FDBE50" fontSize="9.5" fontWeight="800">
+            UPHILL ▲
+          </text>
+          {/* Car Facing Uphill along Right Curb */}
+          <rect x="116" y="38" width="48" height="84" rx="10" fill="#002046" stroke="#FFFFFF" strokeWidth="2" />
+          <rect x="123" y="52" width="34" height="16" rx="3" fill="#AEC7F7" />
+          <rect x="125" y="94" width="30" height="12" rx="2" fill="#87A0CD" />
+          <text x="140" y="84" textAnchor="middle" fill="#FFFFFF" fontSize="8.5" fontWeight="800">FRONT ▲</text>
+          {/* Front Wheel Focus Rings */}
+          <circle cx="114" cy="56" r="8" fill="#FDBE50" stroke="#181C1E" strokeWidth="1.5" />
+          <text x="114" y="59.5" textAnchor="middle" fill="#181C1E" fontSize="10" fontWeight="800">?</text>
+          <circle cx="166" cy="56" r="8" fill="#FDBE50" stroke="#181C1E" strokeWidth="1.5" />
+          <text x="166" y="59.5" textAnchor="middle" fill="#181C1E" fontSize="10" fontWeight="800">?</text>
+          {/* Rear Wheels */}
+          <rect x="111" y="96" width="6" height="18" rx="2" fill="#181C1E" stroke="#FFFFFF" strokeWidth="1" />
+          <rect x="163" y="96" width="6" height="18" rx="2" fill="#181C1E" stroke="#FFFFFF" strokeWidth="1" />
+          <text x="132" y="18" textAnchor="middle" fill="#FFFFFF" fontSize="9.5" fontWeight="800">
+            PARKING UPHILL (WITH CURB)
+          </text>
+        </svg>
+      );
+
+    case 'parking-downhill-curb':
+      return (
+        <svg viewBox="0 0 260 150" className="w-full max-w-[290px] h-auto" role="img" aria-label="Parking Downhill With a Curb Scenario Diagram">
+          <rect width="260" height="150" rx="10" fill="#3B424C" />
+          {/* Road center dashed line */}
+          <line x1="78" y1="0" x2="78" y2="150" stroke="#FDBE50" strokeWidth="2" strokeDasharray="8 6" opacity="0.7" />
+          {/* Right Curb & Sidewalk */}
+          <rect x="190" y="0" width="12" height="150" fill="#C4C6CF" />
+          <rect x="202" y="0" width="58" height="150" fill="#E5E8EB" />
+          <text x="231" y="75" textAnchor="middle" fill="#44474E" fontSize="9.5" fontWeight="800" transform="rotate(90 231 75)">
+            CONCRETE CURB
+          </text>
+          {/* Downhill Grade Indicator */}
+          <path d="M24 44L52 110" stroke="#FDBE50" strokeWidth="3.5" strokeLinecap="round" />
+          <polygon points="43,108 56,120 57,102" fill="#FDBE50" />
+          <text x="38" y="138" textAnchor="middle" fill="#FDBE50" fontSize="9" fontWeight="800">
+            DOWNHILL ▼
+          </text>
+          {/* Car Facing Forward Downhill along Right Curb */}
+          <rect x="116" y="38" width="48" height="84" rx="10" fill="#002046" stroke="#FFFFFF" strokeWidth="2" />
+          <rect x="123" y="52" width="34" height="16" rx="3" fill="#AEC7F7" />
+          <rect x="125" y="94" width="30" height="12" rx="2" fill="#87A0CD" />
+          <text x="140" y="84" textAnchor="middle" fill="#FFFFFF" fontSize="8.5" fontWeight="800">FRONT ▲</text>
+          {/* Front Wheel Focus Rings */}
+          <circle cx="114" cy="56" r="8" fill="#FDBE50" stroke="#181C1E" strokeWidth="1.5" />
+          <text x="114" y="59.5" textAnchor="middle" fill="#181C1E" fontSize="10" fontWeight="800">?</text>
+          <circle cx="166" cy="56" r="8" fill="#FDBE50" stroke="#181C1E" strokeWidth="1.5" />
+          <text x="166" y="59.5" textAnchor="middle" fill="#181C1E" fontSize="10" fontWeight="800">?</text>
+          {/* Rear Wheels */}
+          <rect x="111" y="96" width="6" height="18" rx="2" fill="#181C1E" stroke="#FFFFFF" strokeWidth="1" />
+          <rect x="163" y="96" width="6" height="18" rx="2" fill="#181C1E" stroke="#FFFFFF" strokeWidth="1" />
+          <text x="132" y="18" textAnchor="middle" fill="#FFFFFF" fontSize="9.5" fontWeight="800">
+            PARKING DOWNHILL (WITH CURB)
+          </text>
+        </svg>
+      );
+
+    case 'parking-no-curb':
+      return (
+        <svg viewBox="0 0 260 150" className="w-full max-w-[290px] h-auto" role="img" aria-label="Parking on a Hill Without a Curb Scenario Diagram">
+          <rect width="260" height="150" rx="10" fill="#3B424C" />
+          <line x1="78" y1="0" x2="78" y2="150" stroke="#FDBE50" strokeWidth="2" strokeDasharray="8 6" opacity="0.7" />
+          {/* Soft Grass Shoulder (No Curb) */}
+          <line x1="194" y1="0" x2="194" y2="150" stroke="#FFFFFF" strokeWidth="2.5" strokeDasharray="7 5" />
+          <rect x="196" y="0" width="64" height="150" fill="#00504E" opacity="0.75" />
+          <text x="228" y="75" textAnchor="middle" fill="#FFFFFF" fontSize="9" fontWeight="800" transform="rotate(90 228 75)">
+            NO CURB / SHOULDER
+          </text>
+          {/* Hill Slope Indicator */}
+          <path d="M24 114L52 46" stroke="#FDBE50" strokeWidth="3.5" strokeLinecap="round" />
+          <polygon points="44,48 56,36 57,53" fill="#FDBE50" />
+          <text x="38" y="132" textAnchor="middle" fill="#FDBE50" fontSize="9" fontWeight="800">
+            SLOPE ▲
+          </text>
+          {/* Car Parked Beside Soft Shoulder */}
+          <rect x="116" y="38" width="48" height="84" rx="10" fill="#002046" stroke="#FFFFFF" strokeWidth="2" />
+          <rect x="123" y="52" width="34" height="16" rx="3" fill="#AEC7F7" />
+          <rect x="125" y="94" width="30" height="12" rx="2" fill="#87A0CD" />
+          <text x="140" y="84" textAnchor="middle" fill="#FFFFFF" fontSize="8.5" fontWeight="800">FRONT ▲</text>
+          {/* Front Wheel Focus Rings */}
+          <circle cx="114" cy="56" r="8" fill="#FDBE50" stroke="#181C1E" strokeWidth="1.5" />
+          <text x="114" y="59.5" textAnchor="middle" fill="#181C1E" fontSize="10" fontWeight="800">?</text>
+          <circle cx="166" cy="56" r="8" fill="#FDBE50" stroke="#181C1E" strokeWidth="1.5" />
+          <text x="166" y="59.5" textAnchor="middle" fill="#181C1E" fontSize="10" fontWeight="800">?</text>
+          {/* Rear Wheels */}
+          <rect x="111" y="96" width="6" height="18" rx="2" fill="#181C1E" stroke="#FFFFFF" strokeWidth="1" />
+          <rect x="163" y="96" width="6" height="18" rx="2" fill="#181C1E" stroke="#FFFFFF" strokeWidth="1" />
+          <text x="132" y="18" textAnchor="middle" fill="#FFFFFF" fontSize="9.2" fontWeight="800">
+            HILL PARKING (NO CURB)
+          </text>
+        </svg>
+      );
   }
 }
