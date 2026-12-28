@@ -322,7 +322,7 @@ export function DashboardView({
                         ? isTl
                           ? 'Handa nang Magsimula'
                           : 'No Runs Yet'
-                        : stats.readinessIndex >= 75
+                        : stats.readinessIndex >= 80
                         ? isTl
                           ? 'Pasado sa Target'
                           : 'On Target'
@@ -336,12 +336,12 @@ export function DashboardView({
                 <div className="text-center sm:text-left lg:text-center">
                   <p className="font-display font-bold text-sm text-primary">
                     {isTl ? 'LTO Passing Standard: ' : 'LTO Passing Standard: '}
-                    <span className="text-secondary">50%–80%</span>
+                    <span className="text-secondary">80% (48/60)</span>
                   </p>
                   <p className="text-xs text-on-surface-variant mt-1 leading-relaxed">
                     {isTl
-                      ? '48/60 (80% TDC), 45/60 (75% Non-Pro, Pro at Add DL Code), at 13/25 (50% Untimed CDE Renewal).'
-                      : '48/60 (80% TDC), 45/60 (75% Non-Pro, Pro & Add DL Code), and 13/25 (50% Untimed CDE Renewal).'}
+                      ? 'Hindi bababa sa 48/60 (80% sa ilalim ng RA 10930 IRR) para sa TDC, Non-Pro, Pro at Add DL Code; 13/25 (50%) para sa Untimed CDE Renewal.'
+                      : 'At least 48/60 (80% under RA 10930 IRR) for TDC, Non-Pro, Pro & Add DL Code; 13/25 (50%) for Untimed CDE Renewal.'}
                   </p>
                 </div>
               </div>

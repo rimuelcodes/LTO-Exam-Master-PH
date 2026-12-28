@@ -57,11 +57,11 @@ export const EXAM_TRACKS: ExamTrackMeta[] = [
     },
     officialItems: 60,
     timeLimitMinutes: 60,
-    passingPercentage: 75,
+    passingPercentage: 80,
     highlightTag: { en: 'Most Popular', tl: 'Pinakamadalas' },
     badgeSummary: {
-      en: '60 Items · 60 Mins · 75% Pass (45/60)',
-      tl: '60 Tanong · 60 Min · 75% Pasado (45/60)',
+      en: '60 Items · 60 Mins · 80% Pass (48/60)',
+      tl: '60 Tanong · 60 Min · 80% Pasado (48/60)',
     },
   },
   {
@@ -79,10 +79,10 @@ export const EXAM_TRACKS: ExamTrackMeta[] = [
     },
     officialItems: 60,
     timeLimitMinutes: 60,
-    passingPercentage: 75,
+    passingPercentage: 80,
     badgeSummary: {
-      en: '60 Items · 60 Mins · 75% Pass (45/60)',
-      tl: '60 Tanong · 60 Min · 75% Pasado (45/60)',
+      en: '60 Items · 60 Mins · 80% Pass (48/60)',
+      tl: '60 Tanong · 60 Min · 80% Pasado (48/60)',
     },
   },
   {
@@ -95,15 +95,15 @@ export const EXAM_TRACKS: ExamTrackMeta[] = [
     },
     shortTitle: { en: 'Add DL Code Bridging', tl: 'Add DL Code Bridging' },
     description: {
-      en: 'Full 60-item code/restriction bridging exams (60 mins, 75% pass) for 2W→4W (A→B), 4W→2W (B→A, 400cc rule), and Light→Heavy (B→C/D) (ADD-01 to ADD-06).',
-      tl: 'Buong 60-item na bridging exam (60 min, 75% pasado) para sa 2W→4W (A→B), 4W→2W (B→A, 400cc rule), at Light→Heavy (B→C/D) (ADD-01 hanggang ADD-06).',
+      en: 'Full 60-item code/restriction bridging exams (60 mins, 80% pass = 48/60) for 2W→4W (A→B), 4W→2W (B→A, 400cc rule), and Light→Heavy (B→C/D) (ADD-01 to ADD-06).',
+      tl: 'Buong 60-item na bridging exam (60 min, 80% pasado = 48/60) para sa 2W→4W (A→B), 4W→2W (B→A, 400cc rule), at Light→Heavy (B→C/D) (ADD-01 hanggang ADD-06).',
     },
     officialItems: 60,
     timeLimitMinutes: 60,
-    passingPercentage: 75,
+    passingPercentage: 80,
     badgeSummary: {
-      en: '60 Items · 60 Mins · 75% Pass (45/60)',
-      tl: '60 Tanong · 60 Min · 75% Pasado (45/60)',
+      en: '60 Items · 60 Mins · 80% Pass (48/60)',
+      tl: '60 Tanong · 60 Min · 80% Pasado (48/60)',
     },
   },
   {
@@ -184,7 +184,7 @@ export const ADD_CODE_TRANSITIONS: AddCodeTransitionMeta[] = [
     },
     officialItems: 60,
     timeLimitMinutes: 60,
-    passingPercentage: 75,
+    passingPercentage: 80,
   },
   {
     id: 'B-to-A',
@@ -205,7 +205,7 @@ export const ADD_CODE_TRANSITIONS: AddCodeTransitionMeta[] = [
     },
     officialItems: 60,
     timeLimitMinutes: 60,
-    passingPercentage: 75,
+    passingPercentage: 80,
   },
   {
     id: 'B-to-C',
@@ -226,7 +226,7 @@ export const ADD_CODE_TRANSITIONS: AddCodeTransitionMeta[] = [
     },
     officialItems: 60,
     timeLimitMinutes: 60,
-    passingPercentage: 75,
+    passingPercentage: 80,
   },
 ];
 
@@ -244,7 +244,7 @@ export const OFFICIAL_EXAM_REFERENCE_TABLE = [
     moduleLabel: 'Module 2: Non-Professional DL',
     officialItems: '60 items (LTO Automated)',
     timeLimit: '60 mins',
-    passingScore: '75% (45/60)',
+    passingScore: '80% (48/60)',
     coreQuestions: '8 Core Questions (NPRO-01 to NPRO-08)',
   },
   {
@@ -252,7 +252,7 @@ export const OFFICIAL_EXAM_REFERENCE_TABLE = [
     moduleLabel: 'Module 3: Add DL Code (2W → 4W / B → A / B → C)',
     officialItems: '60 items (All DL Codes)',
     timeLimit: '60 mins',
-    passingScore: '75% (45/60)',
+    passingScore: '80% (48/60)',
     coreQuestions: '6 Core Questions (ADD-01 to ADD-06)',
   },
   {
@@ -260,7 +260,7 @@ export const OFFICIAL_EXAM_REFERENCE_TABLE = [
     moduleLabel: 'Module 4: Professional DL (PUV / Heavy)',
     officialItems: '60 items (LTO Automated)',
     timeLimit: '60 mins',
-    passingScore: '75% (45/60)',
+    passingScore: '80% (48/60)',
     coreQuestions: '6 Core Questions (PRO-01 to PRO-06)',
   },
   {

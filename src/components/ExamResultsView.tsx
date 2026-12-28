@@ -688,7 +688,7 @@ export function ExamResultsView({
               </p>
             </div>
             <span className="text-xs font-semibold text-secondary">
-              {isTl ? 'Target: 75%+ Bawat Paksa' : 'Target Benchmark: 75%+'}
+              {isTl ? 'Target: 80%+ Bawat Paksa' : 'Target Benchmark: 80%+'}
             </span>
           </div>
 
