@@ -59,35 +59,37 @@ function shuffleArray<T>(items: T[]): T[] {
 }
 
 /**
- * Builds a duplicate-free question deck tailored to the selected ExamConfig.
- * - 'core' mode serves the exact Official PDF Core Module Set (e.g., TDC-01..08, NPRO-01..08, ADD-01..06, PRO-01..06, CDE-01..05).
- * - 'official' mode ALWAYS prioritizes the matching Official PDF Core items first, then fills remaining
- *   slots up to official LTO exam length (25, 30, 40, or 60) from supplementary items with zero duplicates.
+ * Builds a duplicate-free, fully randomized question deck tailored to the selected ExamConfig.
+ * Every exam case (TDC, Non-Prof, Prof, Add DL Code, CDE Renewal, Signs Drill, Core Set,
+ * Weak Area Drill, Quick 10, Bookmarks, and Retakes) is shuffled with Fisher-Yates so
+ * questions appear in random order just like the real LTO LTMS examination.
  */
 export function buildExamDeck(
   config: ExamConfig,
   missedQuestionIds: string[] = []
 ): Question[] {
   if (config.customQuestionIds && config.customQuestionIds.length > 0) {
-    return config.customQuestionIds
+    const customQuestions = config.customQuestionIds
       .map((id) => getQuestionById(id))
       .filter((q): q is Question => Boolean(q));
+    return shuffleArray(customQuestions);
   }
 
   const pdfCore = getPdfCoreQuestionsForCategory(config.category);
 
-  // If user selected Core Module Focus, serve the exact PDF core module items in structured sequence
+  // If user selected Core Module Focus, serve the exact PDF core module items in randomized order
   if (config.poolMode === 'core') {
     if (config.category === 'add-code' && config.transition === 'B-to-C') {
-      // For Light->Heavy (B->C), include heavy-vehicle PDF core items + transition-specific items
       const heavyPdf = PDF_CORE_QUESTIONS.filter((q) => q.transition === 'B-to-C');
       const heavyExtra = LTO_QUESTIONS.filter(
         (q) => !q.isOfficialPdfCore && q.transition === 'B-to-C'
       );
-      return [...heavyPdf, ...heavyExtra].slice(0, 8);
+      return shuffleArray(
+        [...shuffleArray(heavyPdf), ...shuffleArray(heavyExtra)].slice(0, 8)
+      );
     }
     if (pdfCore.length > 0) {
-      return pdfCore;
+      return shuffleArray(pdfCore);
     }
   }
 
@@ -109,7 +111,7 @@ export function buildExamDeck(
     return q.categories.includes(config.category);
   });
 
-  // Deduplicate keeping PDF Core first
+  // Deduplicate into category core vs other matching vs supplementary pools
   const seenIds = new Set<string>();
   const prioritizedPdf: Question[] = [];
   const otherExact: Question[] = [];
@@ -125,30 +127,40 @@ export function buildExamDeck(
   }
 
   const supplementary = LTO_QUESTIONS.filter((q) => !seenIds.has(q.id));
+  const targetCount = Math.min(config.itemCount, LTO_QUESTIONS.length);
 
-  let orderedPool: Question[];
+  let selectedDeck: Question[];
 
   if (config.poolMode === 'weak' && missedQuestionIds.length > 0) {
     const missedSet = new Set(missedQuestionIds);
-    const missedFirst = [
+    const missedPool = shuffleArray([
       ...prioritizedPdf.filter((q) => missedSet.has(q.id)),
       ...otherExact.filter((q) => missedSet.has(q.id)),
       ...supplementary.filter((q) => missedSet.has(q.id)),
-    ];
-    const remaining = [
-      ...prioritizedPdf.filter((q) => !missedSet.has(q.id)),
-      ...shuffleArray(otherExact.filter((q) => !missedSet.has(q.id))),
+    ]);
+    const remainingPool = [
+      ...shuffleArray([
+        ...prioritizedPdf.filter((q) => !missedSet.has(q.id)),
+        ...otherExact.filter((q) => !missedSet.has(q.id)),
+      ]),
       ...shuffleArray(supplementary.filter((q) => !missedSet.has(q.id))),
     ];
-    orderedPool = [...missedFirst, ...remaining];
+    selectedDeck = [...missedPool, ...remainingPool].slice(0, targetCount);
+  } else if (targetCount < 25) {
+    // Short drills (e.g., Quick 10, Signs 15): draw purely at random across all matching items
+    const combinedExact = shuffleArray([...prioritizedPdf, ...otherExact]);
+    const combinedPool = [...combinedExact, ...shuffleArray(supplementary)];
+    selectedDeck = combinedPool.slice(0, targetCount);
   } else {
-    // Official LTMS simulation length: keep all matching PDF core questions guaranteed in the deck
-    orderedPool = [
-      ...prioritizedPdf,
+    // Full official exams (25 / 60 items): include category matches + supplementary fill,
+    // then shuffle the entire selected exam deck so item order is completely random
+    const fullPool = [
+      ...shuffleArray(prioritizedPdf),
       ...shuffleArray(otherExact),
       ...shuffleArray(supplementary),
     ];
+    selectedDeck = fullPool.slice(0, targetCount);
   }
 
-  return orderedPool.slice(0, Math.min(config.itemCount, orderedPool.length));
+  return shuffleArray(selectedDeck);
 }

@@ -19,9 +19,9 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       tl: 'Gaano kalayo bago lumiko o lumipat ng linya dapat buksan ang turn signal ng iyong sasakyan?',
     },
     options: [
-      { id: 'A', en: 'Exactly as you start turning the steering wheel.', tl: 'Sa mismong sandaling pinipihit na ang manibela.' },
-      { id: 'B', en: 'At least 30 meters (roughly 3 to 5 seconds) before initiating the turn or lane change.', tl: 'Hindi bababa sa 30 metro (humigit-kumulang 3 hanggang 5 segundo) bago lumiko o lumipat ng linya.' },
-      { id: 'C', en: 'Only if you see a traffic enforcer nearby.', tl: 'Kung may nakikita lamang na traffic enforcer sa malapit.' },
+      { id: 'A', en: 'As you start turning', tl: 'Sa mismong pagliko' },
+      { id: 'B', en: 'At least 30 meters before turning', tl: 'Hindi bababa sa 30 metro bago lumiko' },
+      { id: 'C', en: 'Only when an enforcer is nearby', tl: 'Kung may traffic enforcer lamang' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -43,9 +43,9 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       tl: 'Kapag nagkasalubong ang dalawang sasakyan sa makipot at matarik na kalsada sa bundok, sino ang may karapatan sa daan?',
     },
     options: [
-      { id: 'A', en: 'The vehicle traveling downhill, because gravity makes it faster.', tl: 'Ang sasakyang pababa dahil mas mabilis ito.' },
-      { id: 'B', en: 'The vehicle climbing uphill, because it is harder to stop and restart on a steep incline.', tl: 'Ang sasakyang paakyat, dahil mas mahirap huminto at muling umarangkada sa matarik na ahon.' },
-      { id: 'C', en: 'Whichever vehicle sounds its horn first.', tl: 'Kung sinong unang bumusina.' },
+      { id: 'A', en: 'The vehicle going downhill', tl: 'Ang sasakyang pababa' },
+      { id: 'B', en: 'The vehicle climbing uphill', tl: 'Ang sasakyang paakyat' },
+      { id: 'C', en: 'Whichever sounds its horn first', tl: 'Ang unang bumusina' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -67,9 +67,9 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       tl: 'Kapag nagmamaneho sa gabi nang naka-high beam ang headlight at may kasalubong na sasakyan, ano ang dapat mong gawin?',
     },
     options: [
-      { id: 'A', en: 'Keep high beams on so you can see the road shoulder clearly.', tl: 'Panatilihing naka-high beam upang makita ang gilid ng kalsada.' },
-      { id: 'B', en: 'Switch promptly to low-beam headlights to avoid blinding the oncoming driver.', tl: 'Ibaba agad sa low-beam upang hindi masilaw ang kasalubong na drayber.' },
-      { id: 'C', en: 'Turn off your headlights completely until the car passes.', tl: 'Patayin nang tuluyan ang headlight hanggang makalagpas.' },
+      { id: 'A', en: 'Keep high beams on', tl: 'Panatilihing naka-high beam' },
+      { id: 'B', en: 'Switch promptly to low beams', tl: 'Ibaba agad sa low beam' },
+      { id: 'C', en: 'Turn off headlights completely', tl: 'Patayin nang tuluyan ang headlight' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -91,9 +91,9 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       tl: 'Sa ilalim ng RA 4136 Section 55, ano ang agarang legal na tungkulin ng drayber na nasangkot sa aksidente?',
     },
     options: [
-      { id: 'A', en: 'Leave immediately if you believe the other driver was at fault.', tl: 'Umalis agad kung sa tingin mo ay kasalanan ng kabilang drayber.' },
-      { id: 'B', en: 'Stop immediately, render assistance to anyone injured, show your license and vehicle details, and report to the nearest police station.', tl: 'Huminto agad, tulungan ang nasugatan, ipakita ang lisensya at detalye ng sasakyan, at mag-ulat sa pinakamalapit na pulisya.' },
-      { id: 'C', en: 'Move your car away to another barangay before calling anyone.', tl: 'Ilipat ang sasakyan sa ibang barangay bago tumawag ng tulong.' },
+      { id: 'A', en: 'Leave if the other driver was at fault', tl: 'Umalis kung iba ang may sala' },
+      { id: 'B', en: 'Stop, aid the injured, and report to police', tl: 'Huminto, tumulong, at mag-ulat sa pulis' },
+      { id: 'C', en: 'Move your car to another barangay', tl: 'Ilipat ang sasakyan sa ibang barangay' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -115,9 +115,9 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       tl: 'Sa ilalim ng JAO 2014-01, ano ang parusa sa IKATLONG paglabag ng Reckless Driving?',
     },
     options: [
-      { id: 'A', en: 'A ₱500 fine only.', tl: '₱500 na multa lamang.' },
-      { id: 'B', en: 'A ₱10,000 fine and 6-month suspension of the Driver’s License (with revocation on subsequent offense).', tl: 'Multang ₱10,000 at 6 na buwang suspensyon ng lisensya (at kanselasyon sa susunod na paglabag).' },
-      { id: 'C', en: 'Community service for 1 hour.', tl: '1 oras na community service.' },
+      { id: 'A', en: '₱500 fine only', tl: '₱500 na multa lamang' },
+      { id: 'B', en: '₱10,000 fine and 6-month suspension', tl: '₱10,000 multa at 6-buwang suspensyon' },
+      { id: 'C', en: '1 hour of community service', tl: '1 oras na community service' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -139,9 +139,9 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       tl: 'Kung biglang lumubog ang iyong foot brake at ayaw kumagat habang umaandar, anong sunod-sunod na hakbang ang dapat gawin?',
     },
     options: [
-      { id: 'A', en: 'Turn off the ignition key to LOCK immediately.', tl: 'Patayin agad sa LOCK ang susi ng makina.' },
-      { id: 'B', en: 'Pump the brake pedal, downshift to lower gears for engine braking, apply the handbrake gradually, and steer safely to the shoulder.', tl: 'Bombahin ang preno, mag-downshift sa mababang kambyo, dahan-dahang hilahin ang handbrake, at gumilid sa ligtas na bahagi.' },
-      { id: 'C', en: 'Shift straight into Reverse while moving at 60 km/h.', tl: 'Magkambyo agad sa Reverse habang tumatakbo ng 60 km/h.' },
+      { id: 'A', en: 'Turn ignition key to LOCK immediately', tl: 'Patayin agad sa LOCK ang susi' },
+      { id: 'B', en: 'Pump brakes, downshift, use handbrake slowly', tl: 'Bombahin ang preno, mag-low gear at handbrake' },
+      { id: 'C', en: 'Shift straight into Reverse', tl: 'Magkambyo agad sa Reverse' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -187,9 +187,9 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       tl: 'Ano ang pinakamababang ligtas at legal na lalim ng ukit (tread depth) ng gulong bago ito palitan?',
     },
     options: [
-      { id: 'A', en: '0.2 mm (completely smooth rubber)', tl: '0.2 mm (halos makinis na goma)' },
-      { id: 'B', en: '1.6 mm (down to the built-in tread wear indicator bars)', tl: '1.6 mm (pantay na sa tread wear indicator bars)' },
-      { id: 'C', en: 'Only when the internal steel wire belt becomes visible.', tl: 'Kapag nakikita na lamang ang alambre.' },
+      { id: 'A', en: '0.2 mm (smooth rubber)', tl: '0.2 mm (halos makinis)' },
+      { id: 'B', en: '1.6 mm (tread wear indicator)', tl: '1.6 mm (tread wear indicator)' },
+      { id: 'C', en: 'When wire belt becomes visible', tl: 'Kapag kita na ang alambre' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -211,9 +211,9 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       tl: 'Aling mga sasakyan ang kailangang HUMINTO NANG TULUYAN (5 hanggang 15 metro bago ang riles) sa LAHAT ng tawiran ng tren kahit walang nakikitang tren?',
     },
     options: [
-      { id: 'A', en: 'Private motorcycles and bicycles only.', tl: 'Mga pribadong motorsiklo at bisikleta lamang.' },
-      { id: 'B', en: 'Public utility buses carrying passengers, school buses, and vehicles hauling explosive or flammable hazardous cargo.', tl: 'Mga pampasaherong bus, school bus, at mga sasakyang may dalang pampasabog o flammable hazardous cargo.' },
-      { id: 'C', en: 'Empty pickup trucks only.', tl: 'Mga bakanteng pickup truck lamang.' },
+      { id: 'A', en: 'Private motorcycles and bicycles', tl: 'Pribadong motorsiklo at bisikleta' },
+      { id: 'B', en: 'Public buses, school buses, and HAZMAT trucks', tl: 'Pampasaherong bus, school bus, at HAZMAT truck' },
+      { id: 'C', en: 'Empty pickup trucks only', tl: 'Bakanteng pickup truck lamang' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -235,9 +235,9 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       tl: 'Sa ilalim ng RA 8749 (Philippine Clean Air Act of 1999), anong pagsusuri ang sapilitang kailangan bago mai-renew ang rehistro ng sasakyan sa LTO?',
     },
     options: [
-      { id: 'A', en: 'Passing an accredited Smoke Emission Test / PMVIC roadworthiness compliance check.', tl: 'Pagpasa sa accredited Smoke Emission Test o PMVIC roadworthiness compliance check.' },
-      { id: 'B', en: 'Installing a louder aftermarket open-pipe muffler.', tl: 'Pagkakabit ng mas malakas na open-pipe muffler.' },
-      { id: 'C', en: 'Applying dark tint on the front windshield.', tl: 'Paglalagay ng madilim na tint sa harapang salamin.' },
+      { id: 'A', en: 'Smoke Emission Test or PMVIC check', tl: 'Smoke Emission Test o PMVIC inspection' },
+      { id: 'B', en: 'Installing an open-pipe muffler', tl: 'Pagkakabit ng open-pipe muffler' },
+      { id: 'C', en: 'Applying dark windshield tint', tl: 'Paglalagay ng madilim na tint' },
     ],
     correctOptionId: 'A',
     explanation: {

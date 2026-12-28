@@ -421,8 +421,8 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       tl: 'Ano ang ipinahihiwatig ng dobleng solid na dilaw na linya na may putol-putol na linya sa isang gilid?',
     },
     options: [
-      { id: 'A', en: 'Passing is allowed only from the side with the broken line', tl: 'Maaaring mag-overtake mula sa panig na may putol-putol na linya' },
-      { id: 'B', en: 'Passing is allowed on both sides', tl: 'Maaaring mag-overtake sa magkabilang panig' },
+      { id: 'A', en: 'Pass only from the broken-line side', tl: 'Pwede mag-overtake sa panig ng putol na linya' },
+      { id: 'B', en: 'Passing is allowed on both sides', tl: 'Pwede mag-overtake sa magkabilang panig' },
       { id: 'C', en: 'One-way street ahead', tl: 'One-way street sa unahan' },
     ],
     correctOptionId: 'A',
@@ -478,13 +478,9 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       tl: 'Kapag lumilipat mula sa 2-wheel motorcycle (Code A) patungo sa 4-wheel vehicle (Code B), paano nagbabago ang iyong blind spots?',
     },
     options: [
-      { id: 'A', en: 'Blind spots disappear because of three mirrors', tl: 'Nawawala ang blind spots dahil sa tatlong salamin' },
-      {
-        id: 'B',
-        en: 'A-, B-, and C-pillars plus rear quarters create large blind zones requiring shoulder checks',
-        tl: 'Ang A-, B-, at C-pillars at likurang bahagi ay lumilikha ng malalaking blind zones kaya kailangan ng shoulder check',
-      },
-      { id: 'C', en: 'Only the front bumper has a blind spot', tl: 'Ang harapang bumper lamang ang may blind spot' },
+      { id: 'A', en: 'Blind spots disappear with three mirrors', tl: 'Nawawala ang blind spots dahil sa 3 salamin' },
+      { id: 'B', en: 'Roof pillars create large blind zones', tl: 'May malalaking blind zone ang mga poste' },
+      { id: 'C', en: 'Only the front bumper has a blind spot', tl: 'Harapang bumper lang ang may blind spot' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -509,11 +505,7 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       tl: 'Gaano katagal dapat hawak ang Non-Professional DL (Code A) bago makapag-apply upang magdagdag ng DL Code B (4-wheels)?',
     },
     options: [
-      {
-        id: 'A',
-        en: 'No minimum waiting period (just complete PDC for Code B)',
-        tl: 'Walang minimum waiting period (tapusin lamang ang PDC para sa Code B)',
-      },
+      { id: 'A', en: 'No waiting period (just complete PDC)', tl: 'Walang waiting period (tapusin lang ang PDC)' },
       { id: 'B', en: '6 months', tl: '6 na buwan' },
       { id: 'C', en: '1 year', tl: '1 taon' },
     ],
@@ -540,13 +532,9 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       tl: 'Kapag kakanan gamit ang 4-wheel vehicle kumpara sa motorsiklo, bakit kailangang pumwesto nang mas malapit sa kanang bangketa bago lumiko?',
     },
     options: [
-      {
-        id: 'A',
-        en: 'To prevent motorcycles/cyclists from squeezing into your blind right side',
-        tl: 'Upang maiwasang sumingit ang mga motorsiklo o bisikleta sa kanang blind spot',
-      },
-      { id: 'B', en: 'To make a wider swing into the oncoming lane', tl: 'Upang makabwelo nang malapad sa kabilang linya' },
-      { id: 'C', en: 'Because 4-wheel vehicles cannot turn sharply', tl: 'Dahil hindi kayang lumiko nang matalim ng 4-wheel vehicle' },
+      { id: 'A', en: 'Prevent bikes from squeezing on the right', tl: 'Maiwasang sumingit ang motorsiklo sa kanan' },
+      { id: 'B', en: 'Make a wider swing into oncoming lane', tl: 'Makabwelo nang malapad sa kabilang linya' },
+      { id: 'C', en: '4-wheel cars cannot turn sharply', tl: 'Hindi kayang lumiko nang matalim ng kotse' },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -605,12 +593,8 @@ export const PDF_CORE_QUESTIONS: Question[] = [
     },
     options: [
       { id: 'A', en: 'Driver only', tl: 'Drayber lamang' },
-      { id: 'B', en: 'Driver and front seat passenger only', tl: 'Drayber at pasahero sa harap lamang' },
-      {
-        id: 'C',
-        en: 'Driver, front passenger, and rear passengers (where fitted)',
-        tl: 'Drayber, pasahero sa harap, at mga pasahero sa likod',
-      },
+      { id: 'B', en: 'Driver and front passenger only', tl: 'Drayber at pasahero sa harap lamang' },
+      { id: 'C', en: 'Driver, front, and rear passengers', tl: 'Drayber, harap, at likurang pasahero' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -636,12 +620,8 @@ export const PDF_CORE_QUESTIONS: Question[] = [
     },
     options: [
       { id: 'A', en: 'Motorcycles and tricycles only', tl: 'Motorsiklo at traysikel lamang' },
-      {
-        id: 'B',
-        en: 'Passenger vehicles up to 8 seats and Gross Vehicle Weight (GVW) not exceeding 5,000 kg',
-        tl: 'Pampasaherong sasakyan hanggang 8 upuan at GVW na hindi hihigit sa 5,000 kg',
-      },
-      { id: 'C', en: 'Passenger vans with 9 to 15 seats', tl: 'Pampasaherong van na may 9 hanggang 15 upuan' },
+      { id: 'B', en: 'Passenger cars up to 8 seats (≤ 5,000 kg)', tl: 'Sasakyang hanggang 8 upuan (≤ 5,000 kg)' },
+      { id: 'C', en: 'Passenger vans with 9 to 15 seats', tl: 'Van na may 9 hanggang 15 upuan' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -697,12 +677,8 @@ export const PDF_CORE_QUESTIONS: Question[] = [
     },
     options: [
       { id: 'A', en: '1 meter in front and 1 meter behind', tl: '1 metro sa harap at 1 metro sa likod' },
-      {
-        id: 'B',
-        en: 'At least 4 meters behind and 4 meters in front of the vehicle',
-        tl: 'Hindi bababa sa 4 na metro sa likod at 4 na metro sa harap ng sasakyan',
-      },
-      { id: 'C', en: 'Both placed directly on the roof of the vehicle', tl: 'Parehong nakapatong sa bubong ng sasakyan' },
+      { id: 'B', en: 'At least 4 meters in front and behind', tl: 'Hindi bababa sa 4m sa harap at likod' },
+      { id: 'C', en: 'Both placed on the vehicle roof', tl: 'Parehong nakapatong sa bubong' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -754,13 +730,9 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       tl: 'Kapag ang kargamento ay lumagpas nang higit sa 1 metro sa likuran ng truck, ano ang dapat ikabit sa dulo nito?',
     },
     options: [
-      { id: 'A', en: 'A white cloth at all times', tl: 'Puting tela sa lahat ng oras' },
-      {
-        id: 'B',
-        en: 'A red flag (at least 30x30 cm) by day and a red light visible from 100m at night',
-        tl: 'Pulang bandera (30x30 cm) sa araw at pulang ilaw na kita mula 100m sa gabi',
-      },
-      { id: 'C', en: 'A yellow blinking strobe light', tl: 'Dilaw na kumikislap na ilaw' },
+      { id: 'A', en: 'White cloth at all times', tl: 'Puting tela sa lahat ng oras' },
+      { id: 'B', en: 'Red flag by day; red light at night', tl: 'Pulang bandera sa araw; pulang ilaw sa gabi' },
+      { id: 'C', en: 'Yellow blinking strobe light', tl: 'Dilaw na kumikislap na ilaw' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -818,13 +790,9 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       tl: 'Bago tumawid sa riles ng tren (railroad crossing), ano ang sapilitang dapat gawin ng mga drayber ng PUV (bus/jeepney) at school bus?',
     },
     options: [
-      { id: 'A', en: 'Honk twice and accelerate across', tl: 'Bumusina nang dalawang beses at bilisan ang pagtawid' },
-      {
-        id: 'B',
-        en: 'Stop within 1.5 to 5 meters of the nearest rail, look and listen, and cross in low gear without shifting',
-        tl: 'Huminto sa layong 1.5 hanggang 5 metro mula sa riles, tumingin at makinig, at tumawid nang hindi nagpapalit ng gear',
-      },
-      { id: 'C', en: 'Flash headlights and maintain cruising speed', tl: 'Mag-flash ng headlight at panatilihin ang bilis' },
+      { id: 'A', en: 'Honk twice and accelerate across', tl: 'Bumusina nang dalawa at bilisan' },
+      { id: 'B', en: 'Full stop, look & listen, cross in low gear', tl: 'Huminto, tumingin, tumawid nang low gear' },
+      { id: 'C', en: 'Flash headlights and keep speed', tl: 'Mag-flash ng ilaw at dumiretso' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -853,12 +821,8 @@ export const PDF_CORE_QUESTIONS: Question[] = [
     },
     options: [
       { id: 'A', en: 'Pay double the renewal fee', tl: 'Magbayad ng dobleng renewal fee' },
-      {
-        id: 'B',
-        en: 'Have zero traffic violations (0 demerit points) during the preceding validity period',
-        tl: 'Walang naitalang traffic violation (0 demerit points) sa nakaraang bisa ng lisensya',
-      },
-      { id: 'C', en: 'Hold a Professional license for at least 2 years', tl: 'May hawak na Professional license nang hindi bababa sa 2 taon' },
+      { id: 'B', en: 'Zero traffic violations (0 demerit points)', tl: 'Walang paglabag (0 demerit points)' },
+      { id: 'C', en: 'Hold a Pro license for 2 years', tl: 'May Pro license nang 2 taon' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -934,13 +898,9 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       tl: 'Ano ang mangyayari kung ang isang drayber ay makaipon ng 10 o higit pang demerit points?',
     },
     options: [
-      { id: 'A', en: 'Automatic permanent revocation', tl: 'Awtomatikong permanenteng pagbawi ng lisensya' },
-      {
-        id: 'B',
-        en: "Mandatory completion of a Driver's Re-orientation Course before license renewal",
-        tl: "Sapilitang pagkuha ng Driver's Re-orientation Course bago makapag-renew",
-      },
-      { id: 'C', en: 'Exemption from future renewal fees', tl: 'Libre sa susunod na renewal fee' },
+      { id: 'A', en: 'Automatic permanent revocation', tl: 'Permanenteng pagbawi ng lisensya' },
+      { id: 'B', en: "Mandatory Driver's Re-orientation Course", tl: "Sapilitang Driver's Re-orientation Course" },
+      { id: 'C', en: 'Exemption from renewal fees', tl: 'Libre sa susunod na renewal fee' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -965,11 +925,7 @@ export const PDF_CORE_QUESTIONS: Question[] = [
     },
     options: [
       { id: 'A', en: 'Affidavit of Loss only', tl: 'Affidavit of Loss lamang' },
-      {
-        id: 'B',
-        en: 'Retaking both the Automated Theoretical Exam and Practical Driving Test',
-        tl: 'Muling pagkuha ng Automated Theoretical Exam at Practical Driving Test',
-      },
+      { id: 'B', en: 'Retake theoretical and practical exams', tl: 'Muling kumuha ng theoretical at practical exam' },
       { id: 'C', en: 'Barangay Clearance', tl: 'Barangay Clearance' },
     ],
     correctOptionId: 'B',

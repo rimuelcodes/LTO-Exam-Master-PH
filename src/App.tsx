@@ -194,11 +194,17 @@ export default function App() {
             : 'Weak Area Remediation Drill',
       });
     } else {
-      const rowAndSafety = LTO_QUESTIONS.filter(
+      const rowAndSafetyPool = LTO_QUESTIONS.filter(
         (q) => q.domain === 'right-of-way' || q.domain === 'vehicle-safety'
-      )
-        .slice(0, 10)
-        .map((q) => q.id);
+      ).map((q) => q.id);
+      for (let i = rowAndSafetyPool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [rowAndSafetyPool[i], rowAndSafetyPool[j]] = [
+          rowAndSafetyPool[j],
+          rowAndSafetyPool[i],
+        ];
+      }
+      const rowAndSafety = rowAndSafetyPool.slice(0, 10);
       handleLaunchExam({
         category: 'non-prof',
         mode: 'study',
