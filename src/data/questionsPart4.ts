@@ -43,11 +43,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Only public utility buses and trucks are banned from using air horns.',
         tl: 'Mga pampublikong bus at trak lamang ang pinagbabawalang gumamit ng busina.',
       },
-      {
-        id: 'D',
-        en: 'Music and car stereos must be turned off completely while passing.',
-        tl: 'Dapat patayin nang tuluyan ang radyo ng sasakyan habang dumadaan.',
-      },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -89,11 +84,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         id: 'C',
         en: 'Slow down, avoid unnecessary honking, watch for patients or emergency vehicles, and never block the hospital driveway.',
         tl: 'Magpabagal, iwasan ang pagbusina, maging alerto sa mga pasyente o ambulansya, at huwag kailanman harangan ang pasukan ng ospital.',
-      },
-      {
-        id: 'D',
-        en: 'Park along the hospital curb with hazard lights on while waiting for a passenger.',
-        tl: 'Pumarada sa gilid ng ospital nang naka-hazard lights habang naghihintay ng pasahero.',
       },
     ],
     correctOptionId: 'C',
@@ -137,11 +127,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Maintain highway speed of 60 km/h as long as the road ahead looks clear.',
         tl: 'Panatilihin ang bilis na 60 km/h basta mukhang maluwag ang daan.',
       },
-      {
-        id: 'D',
-        en: 'Rev the engine loudly so pedestrians hear your vehicle approaching.',
-        tl: 'Paugungin nang malakas ang makina upang marinig ng mga tao ang iyong pagdating.',
-      },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -181,16 +166,11 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
       },
       {
         id: 'C',
-        en: 'Leave the transmission in Neutral so the curb alone holds the vehicle.',
-        tl: 'Iwan sa Neutral ang kambyo upang ang bangketa na lamang ang pumigil sa sasakyan.',
-      },
-      {
-        id: 'D',
         en: 'Turn the front wheels AWAY from the curb (to the left) and gently let the tire back-rest against the curb, then engage the handbrake and 1st/Park gear.',
         tl: 'Ipaling ang mga gulong PALAYO sa bangketa (pakaliwa) upang ang likod ng gulong ang sasandal sa bangketa kung aatras, saka ihila ang handbrake at ilagay sa 1st/Park.',
       },
     ],
-    correctOptionId: 'D',
+    correctOptionId: 'C',
     explanation: {
       en: 'Remember "Up, Up, and Away!" When parked uphill WITH a curb, turning the front wheels AWAY from the curb (to the left in right-hand traffic) ensures that if the brakes fail and gravity pulls the car backward, the rear of the front right tire immediately wedges against the curb and stops the car from rolling into traffic.',
       tl: 'Tandaan ang "Up, Up, and Away!" Kapag nakaparada nang pa-ahon na may bangketa, ang pagpaling ng gulong sa harap PALAYO sa bangketa (pakaliwa) ang magsisigurong sasandal ang gulong sa bangketa kung sakaling pumalya ang handbrake.',
@@ -230,11 +210,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         id: 'C',
         en: 'Keep the front wheels straight and rely solely on the parking brake.',
         tl: 'Panatilihing tuwid ang gulong at umasa lamang sa handbrake.',
-      },
-      {
-        id: 'D',
-        en: 'Leave the engine idling with hazard lights flashing while parked.',
-        tl: 'Iwang umaandar ang makina nang nakabukas ang hazard lights habang nakaparada.',
       },
     ],
     correctOptionId: 'B',
@@ -278,11 +253,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Always turn the front wheels to the RIGHT (toward the shoulder/edge of the road) so the vehicle rolls off the roadway if the brakes fail.',
         tl: 'Laging ipaling ang mga gulong sa harap PAKANAN (papunta sa gilid ng daan) upang lumabas sa kalsada ang sasakyan at hindi sa gitna ng trapiko kung pumalya ang preno.',
       },
-      {
-        id: 'D',
-        en: 'Wheel angle does not matter as long as you place small pebbles behind the tires.',
-        tl: 'Hindi mahalaga ang direksyon ng gulong basta may maliliit na bato sa likod nito.',
-      },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -325,11 +295,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'It only applies to private vehicles; PUVs may still stop to pick up commuters.',
         tl: 'Para lamang ito sa mga pribadong sasakyan; maaari pa ring huminto ang mga PUV.',
       },
-      {
-        id: 'D',
-        en: 'It marks an upcoming railroad crossing intersection.',
-        tl: 'Nagpapahiwatig ito ng paparating na riles ng tren.',
-      },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -359,8 +324,8 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
     options: [
       {
         id: 'A',
-        en: 'Turn left quickly as soon as oncoming traffic clears.',
-        tl: 'Lumiko nang mabilis pakaliwa kapag walang kasalubong na sasakyan.',
+        en: 'Proceed straight and use the next permitted intersection, service road, or designated U-turn slot.',
+        tl: 'Dumiretso at gumamit ng susunod na pinapayagang likuan, service road, o nakatalagang U-turn slot.',
       },
       {
         id: 'B',
@@ -372,13 +337,8 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Turn left only if it is past 10:00 PM and no enforcer is visible.',
         tl: 'Lumiko pakaliwa kung lampas alas-10 ng gabi at walang bantay na enforcer.',
       },
-      {
-        id: 'D',
-        en: 'Proceed straight and use the next permitted intersection, service road, or designated U-turn slot.',
-        tl: 'Dumiretso at gumamit ng susunod na pinapayagang likuan, service road, o nakatalagang U-turn slot.',
-      },
     ],
-    correctOptionId: 'D',
+    correctOptionId: 'A',
     explanation: {
       en: 'DPWH Sign R3-13 strictly prohibits making a left turn at the junction (and prohibits U-turns unless otherwise indicated) to prevent cross-traffic collisions and congestion. Drivers must continue straight and reroute legally.',
       tl: 'Mahigpit na ipinagbabawal ng DPWH Sign R3-13 ang pagliko pakaliwa sa interseksyong ito upang maiwasan ang banggaan at pagsisikip ng trapiko. Dumiretso at humanap ng legal na likuan o U-turn slot.',
@@ -418,11 +378,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         id: 'C',
         en: 'Sharp curve to the right ahead; keep right.',
         tl: 'May matalim na kurbada pakanan sa unahan; manatili sa kanan.',
-      },
-      {
-        id: 'D',
-        en: 'Only motorcycles and bicycles may turn right.',
-        tl: 'Mga motorsiklo at bisikleta lamang ang pinapayagang lumiko pakanan.',
       },
     ],
     correctOptionId: 'B',
@@ -466,11 +421,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Traffic on that street moves strictly in ONE direction (to the right); driving against the arrow is illegal counterflow.',
         tl: 'Isang direksyon lamang (pakanan) ang daloy ng trapiko sa kalyeng iyon; bawal at mapanganib ang pagsalubong (counterflow).',
       },
-      {
-        id: 'D',
-        en: 'Detour route exclusively for heavy commercial trucks.',
-        tl: 'Alternatibong ruta para lamang sa mabibigat na trak.',
-      },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -513,11 +463,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Make a sharp 90-degree right turn onto a side street.',
         tl: 'Lumiko nang matalim na 90-degree pakanan sa isang maliit na kalye.',
       },
-      {
-        id: 'D',
-        en: 'Right lane ends; merge immediately into the leftmost lane.',
-        tl: 'Matatapos na ang kanang linya; lumipat agad sa pinakakaliwang linya.',
-      },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -552,21 +497,16 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
       },
       {
         id: 'B',
-        en: 'Expressway toll plaza gates ahead.',
-        tl: 'May papalapit na toll plaza sa expressway.',
+        en: 'Road Narrows Ahead — reduce speed, prepare to merge smoothly, and do not overtake.',
+        tl: 'Kumikitid ang Kalsada sa Unahan — magpabagal, maghandang mag-merge nang maayos, at huwag mag-overtake.',
       },
       {
         id: 'C',
         en: 'Railroad crossing tracks directly ahead.',
         tl: 'May tawiran ng riles ng tren sa unahan.',
       },
-      {
-        id: 'D',
-        en: 'Road Narrows Ahead — reduce speed, prepare to merge smoothly, and do not overtake.',
-        tl: 'Kumikitid ang Kalsada sa Unahan — magpabagal, maghandang mag-merge nang maayos, at huwag mag-overtake.',
-      },
     ],
-    correctOptionId: 'D',
+    correctOptionId: 'B',
     explanation: {
       en: 'DPWH Warning Sign W4-1 warns that the pavement width decreases ahead (such as approaching a narrow bridge or bottleneck). Slow down early, watch oncoming vehicles, and never attempt to overtake.',
       tl: 'Nagbababala ang DPWH Sign W4-1 na kumikitid ang lapad ng kalsada sa unahan (tulad ng makitid na tulay). Magpabagal nang maaga, bantayan ang kasalubong, at huwag mag-overtake.',
@@ -606,11 +546,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         id: 'C',
         en: 'Steep hill up and down ahead.',
         tl: 'May matarik na ahon at lusong sa unahan.',
-      },
-      {
-        id: 'D',
-        en: 'Pedestrian overpass with two staircases ahead.',
-        tl: 'May tawirang tulay ng tao sa unahan.',
       },
     ],
     correctOptionId: 'B',
@@ -655,11 +590,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Winding Road Ahead (series of reverse curves) — reduce speed before entering the curves, stay inside your lane, and never overtake.',
         tl: 'Pasikot-sikot na Kalsada sa Unahan — magpabagal bago pumasok sa mga kurbada, manatili sa sariling linya, at huwag mag-overtake.',
       },
-      {
-        id: 'D',
-        en: 'Zigzag parking bays available on both sides of the highway.',
-        tl: 'May mga zigzag parking bay sa magkabilang gilid ng highway.',
-      },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -702,11 +632,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Quarry truck loading zone; sound your horn continuously.',
         tl: 'Lugar ng kargahan ng trak ng buhangin; bumusina nang tuloy-tuloy.',
       },
-      {
-        id: 'D',
-        en: 'Gravel road surface ahead; accelerate to avoid getting stuck.',
-        tl: 'Graba ang kalsada sa unahan; bilisan ang takbo upang hindi mabalaho.',
-      },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -747,16 +672,11 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
       },
       {
         id: 'C',
-        en: 'Turn off the ignition while coasting down the slope.',
-        tl: 'Patayin ang makina habang bumababa sa matarik na daan.',
-      },
-      {
-        id: 'D',
         en: 'Downshift to a lower gear BEFORE starting the descent so engine braking controls your speed and prevents brake overheating (brake fade).',
         tl: 'Magbaba sa mababang gear (1st/2nd/L) BAGO lumusong upang makatulong ang engine braking at maiwasan ang pag-overheat o pagkawala ng preno (brake fade).',
       },
     ],
-    correctOptionId: 'D',
+    correctOptionId: 'C',
     explanation: {
       en: 'DPWH Sign W5-2 warns of a steep downhill grade. Never coast in Neutral or ride the service brakes continuously, which causes brake overheating and total brake fade—especially in heavy trucks/buses. Downshift to a lower gear beforehand to let engine compression hold your speed.',
       tl: 'Nagbababala ang DPWH Sign W5-2 ng matarik na lusong. Huwag kailanman mag-Neutral o babad sa preno dahil mag-o-overheat ito at mawawalan ng kapit (brake fade). Magbaba agad ng gear bago bumaba upang gamitin ang engine braking.',
@@ -797,11 +717,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Pedestrian crossing exclusively for construction vehicles.',
         tl: 'Tawiran para lamang sa mga sasakyang pang-konstruksyon.',
       },
-      {
-        id: 'D',
-        en: 'Road is permanently closed to all passenger vehicles.',
-        tl: 'Permanenteng sarado ang kalsada sa lahat ng sasakyang pampasahero.',
-      },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -837,11 +752,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         id: 'C',
         en: 'Slow down, refrain from blowing your horn, never cut through the procession, and wait patiently or take an alternate route.',
         tl: 'Magpabagal, huwag bumusina, huwag kailanman sumingit sa gitna ng prusisyon, at maghintay nang tahimik o dumaan sa ibang ruta.',
-      },
-      {
-        id: 'D',
-        en: 'Flash your high beams continuously to signal that you have the green light.',
-        tl: 'Mag-flash nang tuloy-tuloy ng high beam upang ipakitang berde ang iyong ilaw.',
       },
     ],
     correctOptionId: 'C',
@@ -885,11 +795,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Honk loudly in front of the school gate so students wait on the curb.',
         tl: 'Bumusina nang malakas sa tapat ng gate ng paaralan upang maghintay ang mga estudyante.',
       },
-      {
-        id: 'D',
-        en: 'The 20 km/h limit applies only to heavy trucks and public buses.',
-        tl: 'Ang 20 km/h speed limit ay para lamang sa mga trak at pampublikong bus.',
-      },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -919,8 +824,8 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
     options: [
       {
         id: 'A',
-        en: 'Change lanes and pass the stopped vehicle quickly before the pedestrian reaches your lane.',
-        tl: 'Lumipat ng linya at lampasan agad ang humintong sasakyan bago makarating ang tao sa iyong linya.',
+        en: 'Slow down and come to a full stop before the crosswalk—never overtake a vehicle stopped to yield to pedestrians.',
+        tl: 'Magpabagal at ganap na huminto bago ang tawiran—huwag kailanman mag-overtake sa sasakyang huminto upang magpatawid ng tao.',
       },
       {
         id: 'B',
@@ -932,13 +837,8 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Stop directly on top of the white zebra stripes so you can see clearly.',
         tl: 'Huminto mismo sa ibabaw ng puting guhit ng pedestrian lane upang mas makakita.',
       },
-      {
-        id: 'D',
-        en: 'Slow down and come to a full stop before the crosswalk—never overtake a vehicle stopped to yield to pedestrians.',
-        tl: 'Magpabagal at ganap na huminto bago ang tawiran—huwag kailanman mag-overtake sa sasakyang huminto upang magpatawid ng tao.',
-      },
     ],
-    correctOptionId: 'D',
+    correctOptionId: 'A',
     explanation: {
       en: 'Under RA 4136 Sec. 42(c), pedestrians inside marked crosswalks have absolute right of way. A stopped vehicle in the next lane often blocks your view of a crossing child or senior citizen—overtaking it is one of the deadliest urban driving mistakes.',
       tl: 'Sa ilalim ng RA 4136 Sec. 42(c), may ganap na karapatan sa daan ang mga tumatawid sa pedestrian lane. Maaaring tinatakpan ng humintong sasakyan ang taong tumatawid, kaya mahigpit na bawal itong lampasan.',
@@ -973,11 +873,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         id: 'C',
         en: 'Follow closely behind a large bus so its wake pulls your vehicle forward.',
         tl: 'Tumutok nang malapit sa likod ng malaking bus upang mahila ka ng alon nito.',
-      },
-      {
-        id: 'D',
-        en: 'Shift into Neutral midway through the flood if the engine sputters, then restart repeatedly in deep water.',
-        tl: 'Mag-Neutral sa gitna ng baha at paulit-ulit na i-start ang makina kung mamamatayan.',
       },
     ],
     correctOptionId: 'B',
@@ -1015,11 +910,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Never — unless explicitly directed or permitted by the fire department officer in command (or over approved hose ramps).',
         tl: 'Hindi kailanman — maliban kung may malinaw na pahintulot o utos mula sa opisyal ng bumbero sa lugar.',
       },
-      {
-        id: 'D',
-        en: 'Only if you are driving a lightweight motorcycle or private sedan.',
-        tl: 'Kung magaan na motorsiklo o maliit na kotse lamang ang iyong minamaneho.',
-      },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -1056,11 +946,6 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
         en: 'Never under any circumstances anywhere in the Philippines.',
         tl: 'Hindi kailanman pinapayagan sa anumang kalsada sa Pilipinas.',
       },
-      {
-        id: 'D',
-        en: 'Only when you are positioned in the middle lane and no car is to your right.',
-        tl: 'Kapag nasa gitnang linya ka at walang sasakyan sa iyong kanan.',
-      },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -1089,21 +974,16 @@ export const LTO_QUESTIONS_PART_4: Question[] = [
       },
       {
         id: 'B',
-        en: 'You may enter and wait inside the yellow box as long as your traffic light is green.',
-        tl: 'Maaaring pumasok at maghintay sa loob ng yellow box basta berde pa ang iyong ilaw.',
+        en: 'Keep the intersection open — do NOT enter the yellow box unless your exit lane beyond the box is completely clear so you will not block cross traffic.',
+        tl: 'Panatilihing bukas ang interseksyon — HUWAG pumasok sa yellow box kung hindi pa maluwag ang lalabasan mo sa kabilang dulo upang hindi makabara sa trapiko.',
       },
       {
         id: 'C',
         en: 'Only motorcycles and bicycles are prohibited from stopping inside the yellow box.',
         tl: 'Mga motorsiklo at bisikleta lamang ang pinagbabawalang huminto sa loob ng yellow box.',
       },
-      {
-        id: 'D',
-        en: 'Keep the intersection open — do NOT enter the yellow box unless your exit lane beyond the box is completely clear so you will not block cross traffic.',
-        tl: 'Panatilihing bukas ang interseksyon — HUWAG pumasok sa yellow box kung hindi pa maluwag ang lalabasan mo sa kabilang dulo upang hindi makabara sa trapiko.',
-      },
     ],
-    correctOptionId: 'D',
+    correctOptionId: 'B',
     explanation: {
       en: 'Even if your traffic light is green, entering a Yellow Box Junction when traffic ahead is backed up traps your vehicle inside the intersection when the light turns red, causing severe gridlock and incurring a citation for Obstruction of Traffic.',
       tl: 'Kahit berde pa ang traffic light, bawal pumasok sa loob ng Yellow Box kung barado ang kalsada sa unahan. Kung aabutan ka ng pulang ilaw sa loob nito, makakabara ka sa kabilang daloy ng trapiko at maaaring matiketan sa Obstruction of Traffic.',

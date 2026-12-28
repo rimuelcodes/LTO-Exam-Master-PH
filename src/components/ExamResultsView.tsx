@@ -72,7 +72,7 @@ export function ExamResultsView({
         ): item is {
           index: number;
           question: Question;
-          userAnswer: 'A' | 'B' | 'C' | 'D' | undefined;
+          userAnswer: 'A' | 'B' | 'C' | undefined;
           isCorrect: boolean;
           isFlagged: boolean;
         } => Boolean(item)

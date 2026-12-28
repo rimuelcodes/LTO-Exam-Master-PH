@@ -63,8 +63,10 @@ export interface BilingualText {
   tl: string;
 }
 
+export type OptionId = 'A' | 'B' | 'C';
+
 export interface QuestionOption {
-  id: 'A' | 'B' | 'C' | 'D';
+  id: OptionId;
   en: string;
   tl: string;
 }
@@ -83,7 +85,7 @@ export interface Question {
   visualCaption?: BilingualText;
   prompt: BilingualText;
   options: QuestionOption[];
-  correctOptionId: 'A' | 'B' | 'C' | 'D';
+  correctOptionId: OptionId;
   explanation: BilingualText;
 }
 
@@ -117,7 +119,7 @@ export interface ExamSessionResult {
   durationSeconds: number;
   timeLimitSeconds: number;
   questionIds: string[];
-  answers: Record<string, 'A' | 'B' | 'C' | 'D' | undefined>;
+  answers: Record<string, OptionId | undefined>;
   flaggedIds: string[];
 }
 

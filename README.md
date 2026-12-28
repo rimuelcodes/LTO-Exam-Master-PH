@@ -21,7 +21,7 @@ A bilingual (**English / Tagalog**) single-page web application for reviewing an
 - **Examinee Onboarding Landing Page**: First-time users enter their name (or continue as guest) and optionally pick a target LTO exam track. The examinee's name personalizes the dashboard and appears on exported PDF exam reports.
 - **Complete LTMS Exam Modes & Bridging Tracks**:
   - **Study Mode**: Untimed practice with instant right/wrong feedback, legal citations, and bilingual instructor rationales.
-  - **LTO Simulation Mode**: Official countdown timer (or untimed for CDE Renewal), full Question Navigator Grid with **Flagged** status, keyboard shortcuts (`A–D` / `1–4`, `←` / `→`), and answers withheld until submission.
+  - **LTO Simulation Mode**: Official countdown timer (or untimed for CDE Renewal), full Question Navigator Grid with **Flagged** status, keyboard shortcuts (`A–C` / `1–3`, `←` / `→`), and answers withheld until submission.
   - **Add DL Code Configurator**: Tailored tracks for `2-Wheels → 4-Wheels (A/A1 → B/B1/B2)`, `4-Wheels → 2-Wheels (B → A/A1, 400cc rule)`, and `Light → Heavy Vehicles (B → C/D/E)`.
 - **Seamless Bilingual Support (`EN` / `TL` / `EN+TL`)**: Toggle between English, Tagalog, or Dual Bilingual mode mid-exam without losing answers or timer progress, plus built-in Web Speech API Read Aloud support.
 - **127 Verified Bilingual Questions**: Includes all 33 curated Official PDF Core Questions (`TDC-01` through `CDE-05`) plus 94 supplementary LTMS questions covering traffic signs, hill/curb parking, hospitals, churches, school zones, processions, floods, and road courtesy.
@@ -73,7 +73,7 @@ Questions are stored as clean, typed bilingual arrays under `src/data/`:
 - `src/data/questionsPart1.ts`, `questionsPart2.ts`, `questionsPart3.ts`, `questionsPart4.ts` — Supplementary LTMS, visual road signs, hill parking & road courtesy questions
 - `src/data/questions.ts` — Unified `LTO_QUESTIONS` registry and duplicate-free `buildExamDeck` generator
 
-To add new questions, append a `Question` object containing `id`, `categories`, `domain`, `lawCitation`, `ruleOfThumb`, `prompt` (`en`/`tl`), `options` (`A`–`D` in `en`/`tl`), `correctOptionId`, and `explanation` (`en`/`tl`).
+To add new questions, append a `Question` object containing `id`, `categories`, `domain`, `lawCitation`, `ruleOfThumb`, `prompt` (`en`/`tl`), `options` (`A`–`C` in `en`/`tl`), `correctOptionId`, and `explanation` (`en`/`tl`).
 
 ---
 

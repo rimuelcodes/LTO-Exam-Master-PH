@@ -25,7 +25,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Side mirrors alone completely eliminate blind spots on modern cars.', tl: 'Ganap na tinatanggal ng side mirrors ang lahat ng blind spots sa mga bagong kotse.' },
       { id: 'B', en: 'Enclosed roof pillars and rear-quarter zones can hide entire motorcycles or adjacent cars; you must signal, check mirrors, and do a shoulder check.', tl: 'Maaaring matakpan ng mga poste at gilid-likuran ang buong motorsiklo o katabing sasakyan; dapat mag-signal, tumingin sa salamin, at mag-shoulder check.' },
       { id: 'C', en: 'Honking twice automatically clears your blind spot.', tl: 'Ang dalawang busina ay awtomatikong naglilinis ng blind spot.' },
-      { id: 'D', en: 'Cars are wider so motorcycles must always yield when you change lanes.', tl: 'Mas malapad ang kotse kaya laging motorsiklo ang dapat umiwas.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -51,7 +50,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Turn the front wheels sharply to the LEFT (away from the curb), so the rear of the right tire catches the curb if the car rolls back.', tl: 'Ikabig nang sagad PAKALIWA (palayo sa bangketa) upang sumandal sa bangketa ang gulong kung sakaling umatras ang kotse.' },
       { id: 'B', en: 'Turn the front wheels sharply to the RIGHT (toward the curb).', tl: 'Ikabig nang sagad PAKANAN (papunta sa bangketa).' },
       { id: 'C', en: 'Keep the front wheels completely straight.', tl: 'Panatilihing tuwid na tuwid ang unahang gulong.' },
-      { id: 'D', en: 'Leave the transmission in Neutral with wheels straight.', tl: 'Iwanang naka-Neutral ang kambyo nang tuwid ang gulong.' },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -77,7 +75,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Stare exclusively at the backup camera screen while reversing quickly.', tl: 'Tumingin lamang sa backup camera screen habang mabilis na umaatras.' },
       { id: 'B', en: 'Check all around first, reverse slowly while turning your head to look through the rear glass and mirrors, and monitor the front fender swing.', tl: 'Suriin muna ang paligid, umatras nang mabagal habang lumilingon sa likod at mga salamin, at bantayan ang pag-ikot ng unahang fender.' },
       { id: 'C', en: 'Reverse into the main avenue first before checking oncoming vehicles.', tl: 'Umatras muna papunta sa kalsada bago tingnan ang mga paparating na sasakyan.' },
-      { id: 'D', en: 'Accelerate quickly so the maneuver finishes sooner.', tl: 'Bilisan ang pag-atras upang matapos agad.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -103,7 +100,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'On the front passenger seat sitting on an adult’s lap.', tl: 'Sa unahang upuan habang kandong ng matanda.' },
       { id: 'B', en: 'In the rear seat properly secured in an age-, height-, and weight-appropriate Child Restraint System (CRS).', tl: 'Sa likurang upuan na nakakabit nang maayos sa tamang Child Restraint System (CRS) o child car seat.' },
       { id: 'C', en: 'In the front seat as long as the passenger airbag is turned on.', tl: 'Sa unahang upuan basta nakabukas ang passenger airbag.' },
-      { id: 'D', en: 'Anywhere in the cabin if the trip is under 5 kilometers.', tl: 'Kahit saan sa loob ng kotse kung mas maikli sa 5 kilometro ang biyahe.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -134,7 +130,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Use it for cruising at 60 km/h to avoid trucks.', tl: 'Gamitin ito sa pagtakbo ng 60 km/h upang makaiwas sa mga trak.' },
       { id: 'B', en: 'Use it strictly as an overtaking lane, then safely return to the middle or right cruising lane once clear.', tl: 'Gamitin lamang ito bilang overtaking lane, at bumalik nang ligtas sa gitna o kanang linya pagkatapos makalagpas.' },
       { id: 'C', en: 'Stop there briefly if you need to check GPS directions.', tl: 'Huminto roon nang saglit kung kailangang tingnan ang GPS.' },
-      { id: 'D', en: 'It has no speed limit for private sedans.', tl: 'Walang speed limit doon para sa mga pribadong kotse.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -166,7 +161,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'You may leave your car parked for 15 minutes if you turn on hazard lights.', tl: 'Maaari mong iwanan ang sasakyan nang 15 minuto basta nakabukas ang hazard lights.' },
       { id: 'B', en: 'You may stop momentarily to load or unload passengers while remaining at the wheel, but you cannot park or leave the vehicle unattended.', tl: 'Maaaring huminto nang saglit upang magsakay o magbaba habang nasa manibela, ngunit bawal pumarada o iwanan ang sasakyan.' },
       { id: 'C', en: 'Parking is allowed on weekends and holidays.', tl: 'Pinapayagan ang pagparada tuwing Sabado, Linggo, at holiday.' },
-      { id: 'D', en: 'You cannot even stop for a red traffic light.', tl: 'Bawal kahit huminto sa pulang traffic light.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -201,7 +195,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: '150cc and above', tl: '150cc pataas' },
       { id: 'B', en: '200cc and above', tl: '200cc pataas' },
       { id: 'C', en: '400cc and above', tl: '400cc pataas' },
-      { id: 'D', en: 'Any motorcycle capable of reaching 80 km/h', tl: 'Kahit anong motorsiklong kaya ang 80 km/h' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -227,7 +220,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Construction hard hats or bicycle helmets for short barangay rides.', tl: 'Hard hat ng construction o helmet ng bisikleta para sa malapitang biyahe.' },
       { id: 'B', en: 'Standard protective motorcycle helmets bearing the DTI Philippine Standard (PS) mark or ICC sticker, properly strapped.', tl: 'Karaniwang proteksyong helmet ng motorsiklo na may markang PS o ICC sticker mula sa DTI at nakasara nang maayos ang strap.' },
       { id: 'C', en: 'Only the rider needs a helmet; the back-rider is exempt below 40 km/h.', tl: 'Ang drayber lamang ang kailangang mag-helmet; libre ang angkas kung mababa sa 40 km/h.' },
-      { id: 'D', en: 'Novelty half-shell skull caps without chin straps.', tl: 'Mga manipis na novelty helmet kahit walang chin strap.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -253,7 +245,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'When seated in front of the rider holding onto the handlebars.', tl: 'Kapag nakaupo sa harap ng drayber at nakahawak sa manibela.' },
       { id: 'B', en: 'Only when the child’s feet can reach the standard foot pegs, arms can wrap around and grasp the rider’s waist, AND the child wears a standard protective helmet.', tl: 'Kapag abot ng paa ng bata ang standard foot pegs, kayang yakapin ng braso ang baywang ng drayber, AT nakasuot ng tamang protective helmet.' },
       { id: 'C', en: 'When tied to the rider using a blanket or shawl.', tl: 'Kapag nakatali sa drayber gamit ang kumot o alampay.' },
-      { id: 'D', en: 'Whenever the motorcycle stays under 30 km/h on national highways.', tl: 'Basta hindi lalampas sa 30 km/h ang takbo sa national highway.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -279,7 +270,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Stomp exclusively on the rear brake pedal to avoid flipping over.', tl: 'Gamitin lamang ang rear brake upang hindi tumaob.' },
       { id: 'B', en: 'Apply BOTH front and rear brakes progressively (front brake supplies ~70% of stopping power) while keeping the bike upright.', tl: 'Gamitin nang sabay at dahan-dahan ang PAREHONG front at rear brake (~70% ng lakas ay mula sa front brake) habang nakatuwid ang motorsiklo.' },
       { id: 'C', en: 'Squeeze only the front brake abruptly while leaned over in a sharp curve.', tl: 'Biglang pigain ang front brake lamang habang nakahilig sa kurbada.' },
-      { id: 'D', en: 'Turn off the ignition switch instead of using the brakes.', tl: 'Patayin ang susi ng makina sa halip na gumamit ng preno.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -305,7 +295,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Weave rapidly between moving lanes at high speed to stay ahead.', tl: 'Mabilis na sumingit-singit sa gitna ng umaandar na mga sasakyan.' },
       { id: 'B', en: 'Ride in the center oily strip directly behind trucks.', tl: 'Pumuwesto sa madulas na gitnang bahagi ng linya sa likod ng trak.' },
       { id: 'C', en: 'Use designated motorcycle lanes where marked, position yourself visibly away from car blind spots, and keep headlights on.', tl: 'Gumamit ng nakalaang motorcycle lane kung mayroon, pumuwesto nang kita sa salamin ng ibang sasakyan, at panatilihing bukas ang headlight.' },
-      { id: 'D', en: 'Ride along the pedestrian sidewalk during traffic congestion.', tl: 'Dumaan sa bangketa ng mga tao kapag masikip ang trapiko.' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -336,7 +325,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Enter at maximum speed and brake hard midway through the apex.', tl: 'Pumasok nang mabilis at biglang pumreno sa gitna ng kurbada.' },
       { id: 'B', en: 'Reduce speed BEFORE entering the curve, use gentle counter-steering, look through the exit, and avoid sudden braking mid-lean.', tl: 'Magpabagal BAGO pumasok sa kurbada, gumamit ng banayad na counter-steering, tumingin sa labasan ng kurbada, at iwasan ang biglaang preno habang nakahilig.' },
       { id: 'C', en: 'Shift to neutral and coast with feet dangling off the pegs.', tl: 'Mag-neutral habang lumiliko at ibaba ang mga paa.' },
-      { id: 'D', en: 'Cross into the oncoming lane to flatten the curve.', tl: 'Lumipat sa kabilang linya ng kasalubong.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -371,7 +359,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Directly outside the driver’s left window.', tl: 'Sa labas mismo ng kaliwang bintana ng drayber.' },
       { id: 'B', en: 'Along the entire right (passenger) side extending diagonally backward across adjacent lanes, plus directly in front and behind.', tl: 'Sa buong kanang (passenger) bahagi na umaabot nang pahilis sa mga katabing linya, pati na rin sa harap mismo at likuran.' },
       { id: 'C', en: 'Heavy trucks have no blind spots because the cab sits higher.', tl: 'Walang blind spot ang malalaking trak dahil mataas ang upuan ng drayber.' },
-      { id: 'D', en: 'Only the top roof area above the cargo container.', tl: 'Ang bubong lamang ng lalagyan ng kargamento.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -397,7 +384,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'The rear wheels follow a tighter inner path than the front wheels; turn slowly, keep the right side closed against squeezing motorcycles, and swing into the cross street as needed.', tl: 'Mas maikli at papasok ang daan ng likurang gulong kaysa sa unahan; lumiko nang mabagal, isara ang kanang gilid upang walang sumingit, at kunin ang tamang lapad sa lilikuang kalye.' },
       { id: 'B', en: 'The rear wheels always drift wider to the outside of the turn than the front wheels.', tl: 'Laging mas malawak sa labas ang daan ng likurang gulong.' },
       { id: 'C', en: 'Swing far into the left lane BEFORE the intersection leaving an open gap on your right.', tl: 'Lumipat agad pakaliwa BAGO ang kanto at mag-iwan ng maluwag na puwang sa kanan.' },
-      { id: 'D', en: 'Accelerate quickly around the corner so the trailer straightens out.', tl: 'Bilisan ang pagliko upang agad na tumuwid ang trailer.' },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -423,7 +409,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Shift into Neutral to save fuel and hold the foot brake continuously all the way down.', tl: 'Mag-neutral upang makatipid sa krudo at diinan nang tuloy-tuloy ang preno.' },
       { id: 'B', en: 'Select a low gear BEFORE starting the descent to utilize engine/exhaust braking, and apply controlled snub braking rather than riding the pedal.', tl: 'Maglagay sa mababang kambyo BAGO lumusong upang gumamit ng engine/exhaust brake, at gamitin ang kontroladong preno sa halip na tuloy-tuloy na pagtapak.' },
       { id: 'C', en: 'Turn off the engine halfway down to cool the air compressor.', tl: 'Patayin ang makina sa kalagitnaan ng lusong.' },
-      { id: 'D', en: 'Pump the air brake pedal rapidly 20 times in a row.', tl: 'Bombahin nang mabilis ang air brake nang 20 beses na sunod-sunod.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -449,7 +434,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Inside the rear windshield so they do not get stolen.', tl: 'Sa loob ng likurang salamin upang hindi manakaw.' },
       { id: 'B', en: 'At least 4 meters in front and 4 meters behind the stalled vehicle facing approaching traffic (and further back on expressways).', tl: 'Hindi bababa sa 4 na metro sa harap at 4 na metro sa likod ng nasirang sasakyan na nakaharap sa paparating na trapiko.' },
       { id: 'C', en: 'Placed directly touching the front and rear bumpers.', tl: 'Nakatabi mismo nang nakadikit sa harap at likod na bumper.' },
-      { id: 'D', en: 'Only 1 meter behind the vehicle using tree branches instead.', tl: '1 metro lamang sa likod gamit ang mga sanga ng puno.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -475,7 +459,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'That the air tank pressure is completely empty (0 psi) for softer braking.', tl: 'Na walang laman (0 psi) ang tangke ng hangin.' },
       { id: 'B', en: 'That air pressure has built up to normal operating range (typically 100–125 psi) and the low-pressure warning buzzer/light is off.', tl: 'Na umabot na sa normal na presyon (100–125 psi) at nakapatay na ang low-pressure warning light o buzzer.' },
       { id: 'C', en: 'That the emergency spring brakes are disconnected.', tl: 'Na nakatanggal ang emergency spring brakes.' },
-      { id: 'D', en: 'Air pressure gauges only need to be checked once a month.', tl: 'Isang beses sa isang buwan lamang kailangang tingnan.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -501,7 +484,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Leftmost lane at up to 100 km/h.', tl: 'Pinakakaliwang linya hanggang 100 km/h.' },
       { id: 'B', en: 'Outermost right (slow) lane with a maximum speed of 80 km/h (unless posted lower).', tl: 'Pinakakanang linya na may pinakamataas na bilis na 80 km/h (maliban kung may mas mababang karatula).' },
       { id: 'C', en: 'Emergency shoulder lane during rush hour.', tl: 'Emergency shoulder lane tuwing rush hour.' },
-      { id: 'D', en: 'Any lane they prefer as long as hazard lights are blinking.', tl: 'Kahit anong linya basta nakabukas ang hazard lights.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -530,7 +512,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'All applicants over 30 years old regardless of violation record.', tl: 'Lahat ng aplikanteng higit sa 30 taong gulang anuman ang tala ng paglabag.' },
       { id: 'B', en: 'Drivers who have committed ZERO traffic violations (0 demerit points) during their previous license validity period and pass the CDE validation exam.', tl: 'Mga drayber na WALANG naitalang paglabag sa batas-trapiko (0 demerit points) sa nakaraang bisa ng lisensya at nakapasa sa CDE exam.' },
       { id: 'C', en: 'Drivers who pay double the standard LTO renewal fee.', tl: 'Mga drayber na magbabayad nang doble sa bayad sa pag-renew.' },
-      { id: 'D', en: 'Only Professional Driver’s License holders.', tl: 'Mga may hawak lamang ng Professional Driver’s License.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -555,7 +536,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'A simple ₱500 administrative fee is added at renewal.', tl: 'Magdadagdag lamang ng ₱500 na bayad sa pag-renew.' },
       { id: 'B', en: 'The driver’s license is REVOKED, and the holder is disqualified from applying for a new license for at least 2 years.', tl: 'KAKANSALAHIN (revoked) ang lisensya at hindi maaaring mag-apply ng bagong lisensya sa loob ng hindi bababa sa 2 taon.' },
       { id: 'C', en: 'Demerit points automatically reset to zero every January 1st.', tl: 'Awtomatikong nabubura ang demerit points tuwing Enero 1.' },
-      { id: 'D', en: 'Only the vehicle registration is suspended for 30 days.', tl: 'Ang rehistro lamang ng sasakyan ang masususpinde nang 30 araw.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -580,7 +560,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Yes, because the vehicle wheels are not moving.', tl: 'Oo, dahil hindi gumagalaw ang mga gulong ng sasakyan.' },
       { id: 'B', en: 'No — the ban covers both moving vehicles and vehicles temporarily stopped at traffic lights or intersections.', tl: 'Hindi — saklaw ng pagbabawal ang parehong umaandar na sasakyan at ang pansamantalang nakahinto sa traffic light o interseksyon.' },
       { id: 'C', en: 'Yes, as long as the message takes less than 10 seconds.', tl: 'Oo, basta mas mababa sa 10 segundo ang pag-text.' },
-      { id: 'D', en: 'Yes, if the car has tinted windows.', tl: 'Oo, kung madilim ang tint ng mga bintana.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -605,7 +584,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Only on the exact date of expiration', tl: 'Sa mismong petsa lamang ng pagkapaso' },
       { id: 'B', en: 'Up to 60 days prior to the expiration date', tl: 'Hanggang 60 araw bago ang petsa ng pagkapaso' },
       { id: 'C', en: 'Up to 1 year in advance', tl: 'Hanggang 1 taon nang mas maaga' },
-      { id: 'D', en: 'Only after the license has already expired', tl: 'Pagkatapos lamang na mapaso ang lisensya' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -630,7 +608,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'The officer must release the driver with a written reminder.', tl: 'Dapat palayain ng enforcer ang drayber na may paalala lamang.' },
       { id: 'B', en: 'Automatic confiscation and revocation of the driver’s license, in addition to other statutory penalties.', tl: 'Awtomatikong pagkumpiska at pagkansela ng lisensya, bukod pa sa iba pang parusa ng batas.' },
       { id: 'C', en: 'A ₱300 traffic citation ticket only.', tl: 'Isang ₱300 na tiket lamang.' },
-      { id: 'D', en: 'The driver may take the test at home the next morning.', tl: 'Maaaring gawin ang pagsusuri sa bahay kinabukasan.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -655,7 +632,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'No exam is needed; just pay a ₱50 late fee.', tl: 'Hindi kailangan ng exam; magbayad lamang ng ₱50 na multa.' },
       { id: 'B', en: 'The license is delinquent; the holder must pay penalties and retake both the LTO Theoretical and Practical driving examinations.', tl: 'Itinuturing itong delinquent; kailangang magbayad ng multa at muling kumuha ng parehong Theoretical at Practical driving exam sa LTO.' },
       { id: 'C', en: 'The driver must permanently revert to a Student Permit for 5 years.', tl: 'Permanenteng babalik sa Student Permit nang 5 taon.' },
-      { id: 'D', en: 'Only a barangay clearance is needed to reactivate it.', tl: 'Barangay clearance lamang ang kailangan.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -680,7 +656,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Every 6 months without exception.', tl: 'Tuwing 6 na buwan.' },
       { id: 'B', en: 'On the 4th and 7th year from license issuance (within 60 days prior to their birthday).', tl: 'Sa ika-4 at ika-7 taon mula sa pag-isyu ng lisensya (sa loob ng 60 araw bago ang kaarawan).' },
       { id: 'C', en: 'Never again until the 10th year expires.', tl: 'Hindi na kailanman hanggang matapos ang ika-10 taon.' },
-      { id: 'D', en: 'Only if they change home address.', tl: 'Kung lilipat lamang ng tirahan.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -709,7 +684,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'No one; turning left takes priority over oncoming cars.', tl: 'Wala; mas may priyoridad ang lumiliko pakaliwa.' },
       { id: 'B', en: 'All oncoming vehicles traveling straight or turning right, as well as pedestrians crossing the destination street.', tl: 'Sa lahat ng kasalubong na sasakyang dumidiretso o kumakanan, at sa mga taong tumatawid sa kalyeng papasukan mo.' },
       { id: 'C', en: 'Only to trucks and buses approaching from the opposite lane.', tl: 'Sa mga trak at bus lamang na kasalubong.' },
-      { id: 'D', en: 'Only to vehicles behind you.', tl: 'Sa mga sasakyan lamang sa likuran mo.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -734,7 +708,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Treat it as a STOP sign: come to a complete halt, check cross traffic, and proceed only when safe.', tl: 'Ituring itong STOP sign: huminto nang ganap, suriin ang trapiko sa magkabilang panig, at umandar lamang kapag ligtas.' },
       { id: 'B', en: 'Slow down slightly without stopping and cross immediately.', tl: 'Magpabagal nang kaunti nang hindi humihinto at tumawid agad.' },
       { id: 'C', en: 'Wait indefinitely until the light turns solid green.', tl: 'Maghintay hanggang maging berde ang ilaw.' },
-      { id: 'D', en: 'Make an immediate U-turn because the intersection is closed.', tl: 'Mag-U-turn agad dahil sarado ang interseksyon.' },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -759,7 +732,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Turn on hazard blinkers while continuing to drive at 60 km/h.', tl: 'Buksan ang hazard lights habang patuloy na umaandar nang 60 km/h.' },
       { id: 'B', en: 'Turn on low-beam headlights (and fog lamps if equipped); reserve hazard lights strictly for stopped/stalled emergencies.', tl: 'Buksan ang low-beam headlights (at fog lamps kung mayroon); ilaan lamang ang hazard lights kapag nakahinto o nasiraan.' },
       { id: 'C', en: 'Use high-beam headlights to cut through thick fog.', tl: 'Gamitin ang high-beam headlights sa makapal na hamog.' },
-      { id: 'D', en: 'Keep all lights off to prevent reflections.', tl: 'Patayin lahat ng ilaw.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -784,7 +756,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Enter and wait inside the yellow box as long as the light is green.', tl: 'Pumasok at maghintay sa loob ng yellow box basta berde ang ilaw.' },
       { id: 'B', en: 'Do not enter the yellow box unless the lane beyond the intersection is clear enough for your vehicle to exit completely without stopping inside.', tl: 'Huwag pumasok sa yellow box maliban kung maluwag na ang kabilang dulo upang tuluyang makalabas nang hindi hihinto sa loob.' },
       { id: 'C', en: 'Use the yellow box as a loading zone for passengers.', tl: 'Gamitin ang yellow box bilang babaan ng pasahero.' },
-      { id: 'D', en: 'Only heavy trucks are prohibited from stopping inside.', tl: 'Mga malalaking trak lamang ang bawal huminto sa loob.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -809,7 +780,6 @@ export const LTO_QUESTIONS_PART_2: Question[] = [
       { id: 'A', en: 'Follow the green traffic light and drive carefully around the enforcer.', tl: 'Sundin ang berdeng ilaw at umiwas na lamang sa enforcer.' },
       { id: 'B', en: 'Obey the traffic enforcer and come to a complete stop; lawful officer signals supersede traffic lights and signs.', tl: 'Sundin ang traffic enforcer at huminto nang tuluyan; mas mataas ang utos ng enforcer kaysa sa ilaw trapiko.' },
       { id: 'C', en: 'Honk repeatedly to point at the green traffic light.', tl: 'Bumusina nang paulit-ulit at ituro ang berdeng ilaw.' },
-      { id: 'D', en: 'Proceed slowly if the car in front of you ignored the enforcer.', tl: 'Sumunod nang mabagal kung hindi huminto ang sasakyan sa harap mo.' },
     ],
     correctOptionId: 'B',
     explanation: {

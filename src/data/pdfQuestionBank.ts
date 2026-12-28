@@ -32,7 +32,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: '16 years old', tl: '16 taong gulang' },
       { id: 'B', en: '17 years old', tl: '17 taong gulang' },
       { id: 'C', en: '18 years old', tl: '18 taong gulang' },
-      { id: 'D', en: '21 years old', tl: '21 taong gulang' },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -65,7 +64,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: 'Overtaking is allowed anytime', tl: 'Maaaring mag-overtake anumang oras' },
       { id: 'B', en: 'No overtaking on either side', tl: 'Bawal mag-overtake sa magkabilang panig' },
       { id: 'C', en: 'Overtaking is allowed only at night', tl: 'Maaaring mag-overtake sa gabi lamang' },
-      { id: 'D', en: 'Dedicated bicycle lane', tl: 'Eksklusibong daanan ng bisikleta' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -92,7 +90,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: 'Stop completely and wait for green', tl: 'Huminto nang tuluyan at maghintay ng berde' },
       { id: 'B', en: 'Speed up to clear the intersection', tl: 'Bilisan upang makatawid agad' },
       { id: 'C', en: 'Slow down and proceed with caution', tl: 'Magmenor at magpatuloy nang may pag-iingat' },
-      { id: 'D', en: 'Turn right immediately', tl: 'Kumanan kaagad' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -125,7 +122,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: 'Octagon', tl: 'Octagon (walong sulok)' },
       { id: 'B', en: 'Equilateral Triangle with red border', tl: 'Tatsulok na may pulang gilid' },
       { id: 'C', en: 'Inverted Triangle', tl: 'Baliktad na tatsulok' },
-      { id: 'D', en: 'Rectangle', tl: 'Parihaba' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -152,7 +148,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: 'While stopped at a red traffic light', tl: 'Habang nakahinto sa pulang ilaw-trapiko' },
       { id: 'B', en: 'When making an emergency call to authorities', tl: 'Kapag tumatawag sa awtoridad para sa emergency' },
       { id: 'C', en: 'When traffic is moving below 10 km/h', tl: 'Kapag mabagal ang daloy ng trapiko (mababa sa 10 km/h)' },
-      { id: 'D', en: 'While checking GPS maps in your hand', tl: 'Habang hawak ang cellphone para tumingin sa GPS' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -185,7 +180,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: 'The faster vehicle', tl: 'Ang mas mabilis na sasakyan' },
       { id: 'B', en: 'The vehicle on the left', tl: 'Ang sasakyan sa kaliwa' },
       { id: 'C', en: 'The vehicle on the right', tl: 'Ang sasakyan sa kanan' },
-      { id: 'D', en: 'The larger vehicle', tl: 'Ang mas malaking sasakyan' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -212,7 +206,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: '6 months', tl: '6 na buwan' },
       { id: 'B', en: '1 year', tl: '1 taon' },
       { id: 'C', en: '2 years', tl: '2 taon' },
-      { id: 'D', en: '5 years', tl: '5 taon' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -239,7 +232,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: 'One-second rule', tl: 'One-second rule' },
       { id: 'B', en: 'Two- to three-second rule', tl: 'Two- to three-second rule' },
       { id: 'C', en: 'Half-car length rule', tl: 'Kalahating haba ng sasakyan' },
-      { id: 'D', en: 'Five-meter fixed rule', tl: 'Limang metrong distansya' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -270,7 +262,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: '40 km/h', tl: '40 km/h' },
       { id: 'B', en: '60 km/h', tl: '60 km/h' },
       { id: 'C', en: '80 km/h', tl: '80 km/h' },
-      { id: 'D', en: '100 km/h', tl: '100 km/h' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -297,7 +288,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: 'Within 2 meters', tl: 'Sa loob ng 2 metro' },
       { id: 'B', en: 'Within 4 meters', tl: 'Sa loob ng 4 na metro' },
       { id: 'C', en: 'Within 6 meters', tl: 'Sa loob ng 6 na metro' },
-      { id: 'D', en: 'Within 10 meters', tl: 'Sa loob ng 10 metro' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -324,7 +314,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: '0.00%', tl: '0.00%' },
       { id: 'B', en: '0.05%', tl: '0.05%' },
       { id: 'C', en: '0.08%', tl: '0.08%' },
-      { id: 'D', en: '0.10%', tl: '0.10%' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -351,7 +340,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: 'Stop immediately in the middle of your lane', tl: 'Huminto agad sa gitna ng iyong linya' },
       { id: 'B', en: 'Pull over to the right edge of the road and stop', tl: 'Gumilid sa kanang bahagi ng kalsada at huminto' },
       { id: 'C', en: "Speed up so you don't block it", tl: 'Bilisan upang hindi ito maharangan' },
-      { id: 'D', en: 'Follow closely behind it to beat traffic', tl: 'Sumunod nang malapit sa likod nito' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -378,7 +366,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: '7 years old and below', tl: '7 taong gulang pababa' },
       { id: 'B', en: '10 years old and below', tl: '10 taong gulang pababa' },
       { id: 'C', en: '12 years old and below', tl: '12 taong gulang pababa' },
-      { id: 'D', en: '15 years old and below', tl: '15 taong gulang pababa' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -405,7 +392,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: 'Shift to Neutral to save fuel', tl: 'Ilagay sa Neutral upang makatipid sa gasolina' },
       { id: 'B', en: 'Shift to a lower gear for engine braking', tl: 'Mag-shift sa mas mababang gear (engine braking)' },
       { id: 'C', en: 'Keep your foot continuously on the clutch', tl: 'Nakatapak nang tuloy-tuloy sa clutch' },
-      { id: 'D', en: 'Use high gear and ride the foot brake', tl: 'Gumamit ng high gear at tuloy-tuloy na apak sa preno' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -438,7 +424,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: 'Passing is allowed only from the side with the broken line', tl: 'Maaaring mag-overtake mula sa panig na may putol-putol na linya' },
       { id: 'B', en: 'Passing is allowed on both sides', tl: 'Maaaring mag-overtake sa magkabilang panig' },
       { id: 'C', en: 'One-way street ahead', tl: 'One-way street sa unahan' },
-      { id: 'D', en: 'Bus lane only', tl: 'Linya para sa bus lamang' },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -465,7 +450,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: 'Away from the curb (to the left)', tl: 'Palayo sa bangketa (pakaliwa)' },
       { id: 'B', en: 'Toward the curb (to the right)', tl: 'Patungo sa bangketa (pakanan)' },
       { id: 'C', en: 'Straight ahead', tl: 'Nakadiretso lamang' },
-      { id: 'D', en: 'Any direction as long as handbrake is on', tl: 'Kahit saan basta nakataas ang handbrake' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -501,7 +485,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
         tl: 'Ang A-, B-, at C-pillars at likurang bahagi ay lumilikha ng malalaking blind zones kaya kailangan ng shoulder check',
       },
       { id: 'C', en: 'Only the front bumper has a blind spot', tl: 'Ang harapang bumper lamang ang may blind spot' },
-      { id: 'D', en: 'Side mirrors cover 360 degrees around the car', tl: 'Sakop ng side mirrors ang buong 360 degrees ng kotse' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -533,7 +516,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       },
       { id: 'B', en: '6 months', tl: '6 na buwan' },
       { id: 'C', en: '1 year', tl: '1 taon' },
-      { id: 'D', en: '2 years', tl: '2 taon' },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -565,7 +547,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       },
       { id: 'B', en: 'To make a wider swing into the oncoming lane', tl: 'Upang makabwelo nang malapad sa kabilang linya' },
       { id: 'C', en: 'Because 4-wheel vehicles cannot turn sharply', tl: 'Dahil hindi kayang lumiko nang matalim ng 4-wheel vehicle' },
-      { id: 'D', en: 'To block pedestrians from crossing', tl: 'Upang harangan ang mga tumatawid' },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -599,7 +580,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: '150cc', tl: '150cc' },
       { id: 'B', en: '250cc', tl: '250cc' },
       { id: 'C', en: '400cc', tl: '400cc' },
-      { id: 'D', en: '600cc', tl: '600cc' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -631,7 +611,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
         en: 'Driver, front passenger, and rear passengers (where fitted)',
         tl: 'Drayber, pasahero sa harap, at mga pasahero sa likod',
       },
-      { id: 'D', en: 'Only on expressways', tl: 'Sa mga expressway lamang' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -663,7 +642,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
         tl: 'Pampasaherong sasakyan hanggang 8 upuan at GVW na hindi hihigit sa 5,000 kg',
       },
       { id: 'C', en: 'Passenger vans with 9 to 15 seats', tl: 'Pampasaherong van na may 9 hanggang 15 upuan' },
-      { id: 'D', en: 'Heavy cargo trucks above 5,000 kg', tl: 'Malalaking cargo truck na lampas 5,000 kg' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -694,7 +672,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: '0.00% (Zero tolerance)', tl: '0.00% (Zero tolerance)' },
       { id: 'B', en: '0.02%', tl: '0.02%' },
       { id: 'C', en: '0.05%', tl: '0.05%' },
-      { id: 'D', en: '0.08%', tl: '0.08%' },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -726,7 +703,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
         tl: 'Hindi bababa sa 4 na metro sa likod at 4 na metro sa harap ng sasakyan',
       },
       { id: 'C', en: 'Both placed directly on the roof of the vehicle', tl: 'Parehong nakapatong sa bubong ng sasakyan' },
-      { id: 'D', en: '50 meters behind only', tl: '50 metro sa likuran lamang' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -754,7 +730,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: '30 km/h', tl: '30 km/h' },
       { id: 'B', en: '50 km/h', tl: '50 km/h' },
       { id: 'C', en: '80 km/h', tl: '80 km/h' },
-      { id: 'D', en: '100 km/h', tl: '100 km/h' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -786,7 +761,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
         tl: 'Pulang bandera (30x30 cm) sa araw at pulang ilaw na kita mula 100m sa gabi',
       },
       { id: 'C', en: 'A yellow blinking strobe light', tl: 'Dilaw na kumikislap na ilaw' },
-      { id: 'D', en: 'Nothing is required if tied securely', tl: 'Walang kailangan basta nakatali nang maayos' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -814,7 +788,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: 'Code B1', tl: 'Code B1' },
       { id: 'B', en: 'Code C', tl: 'Code C' },
       { id: 'C', en: 'Code D', tl: 'Code D' },
-      { id: 'D', en: 'Code BE', tl: 'Code BE' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -852,7 +825,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
         tl: 'Huminto sa layong 1.5 hanggang 5 metro mula sa riles, tumingin at makinig, at tumawid nang hindi nagpapalit ng gear',
       },
       { id: 'C', en: 'Flash headlights and maintain cruising speed', tl: 'Mag-flash ng headlight at panatilihin ang bilis' },
-      { id: 'D', en: 'Stop only if the crossing barrier is down', tl: 'Huminto lamang kung nakababa ang harang' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -887,7 +859,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
         tl: 'Walang naitalang traffic violation (0 demerit points) sa nakaraang bisa ng lisensya',
       },
       { id: 'C', en: 'Hold a Professional license for at least 2 years', tl: 'May hawak na Professional license nang hindi bababa sa 2 taon' },
-      { id: 'D', en: 'Complete a 15-hour TDC again', tl: 'Ulitin ang 15-oras na TDC' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -914,7 +885,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: '10 out of 25 (40%)', tl: '10 sa 25 (40%)' },
       { id: 'B', en: '13 out of 25 (50%)', tl: '13 sa 25 (50%)' },
       { id: 'C', en: '15 out of 25 (60%)', tl: '15 sa 25 (60%)' },
-      { id: 'D', en: '20 out of 25 (80%)', tl: '20 sa 25 (80%)' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -941,7 +911,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
       { id: 'A', en: '1 demerit point', tl: '1 demerit point' },
       { id: 'B', en: '3 demerit points', tl: '3 demerit points' },
       { id: 'C', en: '5 demerit points', tl: '5 demerit points' },
-      { id: 'D', en: '10 demerit points', tl: '10 demerit points' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -972,7 +941,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
         tl: "Sapilitang pagkuha ng Driver's Re-orientation Course bago makapag-renew",
       },
       { id: 'C', en: 'Exemption from future renewal fees', tl: 'Libre sa susunod na renewal fee' },
-      { id: 'D', en: 'Downgrade from Pro to Non-Pro', tl: 'Pagbaba mula Pro patungong Non-Pro' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -1003,7 +971,6 @@ export const PDF_CORE_QUESTIONS: Question[] = [
         tl: 'Muling pagkuha ng Automated Theoretical Exam at Practical Driving Test',
       },
       { id: 'C', en: 'Barangay Clearance', tl: 'Barangay Clearance' },
-      { id: 'D', en: 'A new Student Permit', tl: 'Bagong Student Permit' },
     ],
     correctOptionId: 'B',
     explanation: {

@@ -22,7 +22,6 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       { id: 'A', en: 'Exactly as you start turning the steering wheel.', tl: 'Sa mismong sandaling pinipihit na ang manibela.' },
       { id: 'B', en: 'At least 30 meters (roughly 3 to 5 seconds) before initiating the turn or lane change.', tl: 'Hindi bababa sa 30 metro (humigit-kumulang 3 hanggang 5 segundo) bago lumiko o lumipat ng linya.' },
       { id: 'C', en: 'Only if you see a traffic enforcer nearby.', tl: 'Kung may nakikita lamang na traffic enforcer sa malapit.' },
-      { id: 'D', en: '2 meters before the corner.', tl: '2 metro bago ang kanto.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -47,7 +46,6 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       { id: 'A', en: 'The vehicle traveling downhill, because gravity makes it faster.', tl: 'Ang sasakyang pababa dahil mas mabilis ito.' },
       { id: 'B', en: 'The vehicle climbing uphill, because it is harder to stop and restart on a steep incline.', tl: 'Ang sasakyang paakyat, dahil mas mahirap huminto at muling umarangkada sa matarik na ahon.' },
       { id: 'C', en: 'Whichever vehicle sounds its horn first.', tl: 'Kung sinong unang bumusina.' },
-      { id: 'D', en: 'The vehicle closest to the cliff edge must reverse blindly.', tl: 'Ang sasakyang malapit sa bangin ang dapat umatras.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -72,7 +70,6 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       { id: 'A', en: 'Keep high beams on so you can see the road shoulder clearly.', tl: 'Panatilihing naka-high beam upang makita ang gilid ng kalsada.' },
       { id: 'B', en: 'Switch promptly to low-beam headlights to avoid blinding the oncoming driver.', tl: 'Ibaba agad sa low-beam upang hindi masilaw ang kasalubong na drayber.' },
       { id: 'C', en: 'Turn off your headlights completely until the car passes.', tl: 'Patayin nang tuluyan ang headlight hanggang makalagpas.' },
-      { id: 'D', en: 'Flash your high beams repeatedly.', tl: 'Mag-flash ng high beam nang paulit-ulit.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -97,7 +94,6 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       { id: 'A', en: 'Leave immediately if you believe the other driver was at fault.', tl: 'Umalis agad kung sa tingin mo ay kasalanan ng kabilang drayber.' },
       { id: 'B', en: 'Stop immediately, render assistance to anyone injured, show your license and vehicle details, and report to the nearest police station.', tl: 'Huminto agad, tulungan ang nasugatan, ipakita ang lisensya at detalye ng sasakyan, at mag-ulat sa pinakamalapit na pulisya.' },
       { id: 'C', en: 'Move your car away to another barangay before calling anyone.', tl: 'Ilipat ang sasakyan sa ibang barangay bago tumawag ng tulong.' },
-      { id: 'D', en: 'Refuse to show your driver’s license until your lawyer arrives.', tl: 'Tumangging ipakita ang lisensya hanggang dumating ang abogado.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -122,7 +118,6 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       { id: 'A', en: 'A ₱500 fine only.', tl: '₱500 na multa lamang.' },
       { id: 'B', en: 'A ₱10,000 fine and 6-month suspension of the Driver’s License (with revocation on subsequent offense).', tl: 'Multang ₱10,000 at 6 na buwang suspensyon ng lisensya (at kanselasyon sa susunod na paglabag).' },
       { id: 'C', en: 'Community service for 1 hour.', tl: '1 oras na community service.' },
-      { id: 'D', en: 'A written warning mailed to the vehicle owner.', tl: 'Nakasulat na babala lamang.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -147,7 +142,6 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       { id: 'A', en: 'Turn off the ignition key to LOCK immediately.', tl: 'Patayin agad sa LOCK ang susi ng makina.' },
       { id: 'B', en: 'Pump the brake pedal, downshift to lower gears for engine braking, apply the handbrake gradually, and steer safely to the shoulder.', tl: 'Bombahin ang preno, mag-downshift sa mababang kambyo, dahan-dahang hilahin ang handbrake, at gumilid sa ligtas na bahagi.' },
       { id: 'C', en: 'Shift straight into Reverse while moving at 60 km/h.', tl: 'Magkambyo agad sa Reverse habang tumatakbo ng 60 km/h.' },
-      { id: 'D', en: 'Jump out of the moving vehicle immediately.', tl: 'Tumalon agad palabas ng umaandar na sasakyan.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -172,7 +166,6 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       { id: 'A', en: 'At least 2 meters.', tl: 'Hindi bababa sa 2 metro.' },
       { id: 'B', en: 'At least 6 meters.', tl: 'Hindi bababa sa 6 na metro.' },
       { id: 'C', en: 'At least 1 meter.', tl: 'Hindi bababa sa 1 metro.' },
-      { id: 'D', en: 'Right on the corner if the sidewalk is wide.', tl: 'Sa mismong kanto kung malapad ang bangketa.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -197,7 +190,6 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       { id: 'A', en: '0.2 mm (completely smooth rubber)', tl: '0.2 mm (halos makinis na goma)' },
       { id: 'B', en: '1.6 mm (down to the built-in tread wear indicator bars)', tl: '1.6 mm (pantay na sa tread wear indicator bars)' },
       { id: 'C', en: 'Only when the internal steel wire belt becomes visible.', tl: 'Kapag nakikita na lamang ang alambre.' },
-      { id: 'D', en: 'Tread depth does not matter for rear tires.', tl: 'Hindi mahalaga ang lalim ng ukit sa likurang gulong.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -222,7 +214,6 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       { id: 'A', en: 'Private motorcycles and bicycles only.', tl: 'Mga pribadong motorsiklo at bisikleta lamang.' },
       { id: 'B', en: 'Public utility buses carrying passengers, school buses, and vehicles hauling explosive or flammable hazardous cargo.', tl: 'Mga pampasaherong bus, school bus, at mga sasakyang may dalang pampasabog o flammable hazardous cargo.' },
       { id: 'C', en: 'Empty pickup trucks only.', tl: 'Mga bakanteng pickup truck lamang.' },
-      { id: 'D', en: 'No vehicle needs to stop if the crossing gate is raised.', tl: 'Walang sasakyang kailangang huminto kung nakataas ang harang.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -247,7 +238,6 @@ export const LTO_QUESTIONS_PART_3: Question[] = [
       { id: 'A', en: 'Passing an accredited Smoke Emission Test / PMVIC roadworthiness compliance check.', tl: 'Pagpasa sa accredited Smoke Emission Test o PMVIC roadworthiness compliance check.' },
       { id: 'B', en: 'Installing a louder aftermarket open-pipe muffler.', tl: 'Pagkakabit ng mas malakas na open-pipe muffler.' },
       { id: 'C', en: 'Applying dark tint on the front windshield.', tl: 'Paglalagay ng madilim na tint sa harapang salamin.' },
-      { id: 'D', en: 'Replacing the car battery every 6 months.', tl: 'Pagpapalit ng baterya tuwing 6 na buwan.' },
     ],
     correctOptionId: 'A',
     explanation: {

@@ -20,6 +20,7 @@ import type {
   ExamConfig,
   ExamSessionResult,
   LanguageMode,
+  OptionId,
   Question,
 } from '../types';
 import { RoadSignVisual } from './RoadSignSvg';
@@ -50,7 +51,7 @@ export function ActiveExamView({
   onCompleteExam,
 }: ActiveExamViewProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [answers, setAnswers] = useState<Record<string, 'A' | 'B' | 'C' | 'D'>>({});
+  const [answers, setAnswers] = useState<Record<string, OptionId>>({});
   const [flaggedIds, setFlaggedIds] = useState<string[]>([]);
   const [elapsedSeconds, setElapsedSeconds] = useState(0);
   const [showGridModal, setShowGridModal] = useState(false);
@@ -154,7 +155,7 @@ export function ActiveExamView({
     }
   }, [currentIndex, language]);
 
-  // Keyboard shortcuts (A-D / 1-4 to select, ArrowLeft / ArrowRight to navigate)
+  // Keyboard shortcuts (A-C / 1-3 to select, ArrowLeft / ArrowRight to navigate)
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (showGridModal || showSubmitModal || exitModalOpen) return;
@@ -165,15 +166,13 @@ export function ActiveExamView({
       } else if (e.key === 'ArrowLeft' && currentIndex > 0) {
         setCurrentIndex((i) => i - 1);
       } else {
-        const keyMap: Record<string, 'A' | 'B' | 'C' | 'D'> = {
+        const keyMap: Record<string, OptionId> = {
           '1': 'A',
           '2': 'B',
           '3': 'C',
-          '4': 'D',
           a: 'A',
           b: 'B',
           c: 'C',
-          d: 'D',
         };
         const opt = keyMap[e.key.toLowerCase()];
         if (opt) {
@@ -197,7 +196,7 @@ export function ActiveExamView({
     showSubmitModal,
   ]);
 
-  const handleSelectOption = (optionId: 'A' | 'B' | 'C' | 'D') => {
+  const handleSelectOption = (optionId: OptionId) => {
     if (!currentQuestion) return;
     // In Study Mode, once an option is clicked for that item, keep immediate evaluation visible
     if (!isSimulation && answers[currentQuestion.id]) return;

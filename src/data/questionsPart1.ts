@@ -30,7 +30,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Yield to all approaching vehicles from the right intersection.', tl: 'Magbigay-daan sa lahat ng papalapit na sasakyan mula sa kanang interseksyon.' },
       { id: 'B', en: 'No Entry for all types of vehicular traffic into this roadway.', tl: 'Bawal pumasok ang lahat ng uri ng sasakyan sa kalyeng ito.' },
       { id: 'C', en: 'Stop only when school children or pedestrians are crossing.', tl: 'Huminto lamang kung may tumatawid na mag-aaral o pedestrian.' },
-      { id: 'D', en: 'One-way street ahead; entry permitted for public utility vehicles only.', tl: 'Isahang daan sa unahan; pinapayagan lamang ang mga pampublikong sasakyan (PUV).' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -55,7 +54,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Anytime during daylight hours as long as they stay in the outer lane.', tl: 'Kahit anong oras sa araw basta manatili lamang sa pinakakanang linya.' },
       { id: 'B', en: 'Only when accompanied by a duly licensed driver holding the appropriate DL code for that vehicle.', tl: 'Kapag may kasamang duly licensed driver na may tamang DL code para sa sasakyang minamaneho.' },
       { id: 'C', en: 'Alone on barangay streets, provided speed does not exceed 30 km/h.', tl: 'Mag-isa sa kalsada ng barangay basta hindi lalampas sa 30 km/h.' },
-      { id: 'D', en: 'Only after completing 5 hours of self-practice with a family member.', tl: 'Pagkatapos lamang ng 5 oras na sariling pagsasanay kasama ang kapamilya.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -86,7 +84,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Slow down to 10 km/h and proceed if no vehicle is visible.', tl: 'Magpabagal sa 10 km/h at dumiretso kung walang nakikitang sasakyan.' },
       { id: 'B', en: 'Come to a complete stop before the stop line or crosswalk, yield to traffic and pedestrians, then proceed when safe.', tl: 'Ganap na huminto bago ang stop line o tawiran, magbigay-daan sa lahat ng sasakyan at pedestrian, at umandar lamang kapag ligtas na.' },
       { id: 'C', en: 'Honk twice to warn cross traffic before passing slowly.', tl: 'Bumusina nang dalawang beses bilang babala bago dahan-dahang dumaan.' },
-      { id: 'D', en: 'Stop only if a traffic enforcer is manually directing traffic.', tl: 'Huminto lamang kung may traffic enforcer na nagmamando ng trapiko.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -117,7 +114,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Maintain speed because you have absolute priority over merging lanes.', tl: 'Panatilihin ang bilis dahil ikaw ang may ganap na karapatan sa daan.' },
       { id: 'B', en: 'Slow down, prepare to stop if necessary, and yield the right-of-way to vehicles on the main road or intersection.', tl: 'Magpabagal, maghandang huminto kung kinakailangan, at magbigay-daan sa mga sasakyan sa pangunahing kalsada.' },
       { id: 'C', en: 'Danger of falling rocks ahead; stay on the shoulder.', tl: 'Panganib ng nahuhulog na bato sa unahan; manatili sa gilid ng kalsada.' },
-      { id: 'D', en: 'Turn back immediately because the road is closed.', tl: 'Bumalik agad dahil sarado ang kalsada sa unahan.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -148,7 +144,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Flash your headlights and accelerate past them before they reach your lane.', tl: 'Mag-flash ng ilaw at bilisan ang takbo upang mauna bago sila umabot sa iyong linya.' },
       { id: 'B', en: 'Slow down and stop behind the crosswalk line until pedestrians have safely cleared your path.', tl: 'Magpabagal at huminto sa likod ng linya ng tawiran hanggang ligtas na makatawid ang mga tao.' },
       { id: 'C', en: 'Overtake any vehicle that has stopped in front of the crosswalk.', tl: 'Mag-overtake sa anumang sasakyang huminto sa harap ng tawiran.' },
-      { id: 'D', en: 'Sound your horn continuously until they run across.', tl: 'Bumusina nang tuloy-tuloy hanggang tumakbo sila patawid.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -173,7 +168,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Half a car length regardless of speed.', tl: 'Kalahating haba ng sasakyan anuman ang bilis.' },
       { id: 'B', en: 'At least a 2 to 3-second time gap from a fixed roadside landmark.', tl: 'Hindi bababa sa 2 hanggang 3 segundong pagitan mula sa isang nakapirming palatandaan sa gilid ng kalsada.' },
       { id: 'C', en: 'Close enough to read the rear inspection sticker of the vehicle ahead.', tl: 'Sapat na lapit upang mabasa ang sticker sa likod ng sasakyang sinusundan.' },
-      { id: 'D', en: 'Always exactly 1 meter bumper-to-bumper to prevent others from cutting in.', tl: 'Laging eksaktong 1 metro ang pagitan upang walang sumingit.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -204,7 +198,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Brake hard repeatedly to dry the tires quickly.', tl: 'Pumreno nang malakas at paulit-ulit upang matuyo agad ang gulong.' },
       { id: 'B', en: 'Reduce speed gradually, avoid sudden steering or hard braking, and increase following distance.', tl: 'Unti-unting magpabagal, iwasan ang biglaang kabig ng manibela o biglaang preno, at dagdagan ang agwat sa sinusundan.' },
       { id: 'C', en: 'Turn on hazard lights and drive at 80 km/h to pass the wet area quickly.', tl: 'Buksan ang hazard lights at magpatakbo ng 80 km/h upang makalagpas agad.' },
-      { id: 'D', en: 'Shift immediately to neutral while rolling through puddles.', tl: 'Magkambyo agad sa neutral habang dumadaan sa tubig-ulan.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -235,7 +228,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Parking along the curb is free for up to 2 hours.', tl: 'Libreng pumarada sa gilid ng kalsada hanggang 2 oras.' },
       { id: 'B', en: 'A hospital is nearby; drive quietly, refrain from blowing your horn unnecessarily, and watch for ambulances.', tl: 'May malapit na ospital; magmaneho nang tahimik, iwasan ang pagbusina kung hindi emergency, at maging alerto sa ambulansya.' },
       { id: 'C', en: 'Helipad landing zone ahead; switch off headlights.', tl: 'May helipad sa unahan; patayin ang mga headlight.' },
-      { id: 'D', en: 'Highway toll gate ahead; prepare exact cash.', tl: 'May toll gate ng highway sa unahan; maghanda ng eksaktong bayad.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -266,7 +258,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: '20 km/h', tl: '20 km/h' },
       { id: 'B', en: '40 km/h', tl: '40 km/h' },
       { id: 'C', en: '60 km/h', tl: '60 km/h' },
-      { id: 'D', en: '50 km/h', tl: '50 km/h' },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -291,7 +282,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Speedometer calibration', tl: 'Kalibrasyon ng speedometer' },
       { id: 'B', en: 'Self (driver’s physical, mental, and emotional fitness to drive)', tl: 'Self (pisikal, mental, at emosyonal na kahandaan ng drayber na magmaneho)' },
       { id: 'C', en: 'Spare windshield wipers', tl: 'Reserbang wiper ng salamin' },
-      { id: 'D', en: 'Stereo and dashboard speaker volume', tl: 'Lakas ng stereo at speaker ng sasakyan' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -325,7 +315,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Vehicle A, because it is traveling on the left approach.', tl: 'Sasakyan A, dahil ito ay nasa kaliwang bahagi.' },
       { id: 'B', en: 'Whichever driver blows their horn and flashes headlights first.', tl: 'Kung sinong drayber ang unang bumusina at nag-flash ng headlight.' },
       { id: 'C', en: 'Vehicle B, because the driver on the left (A) must yield to the vehicle on the right (B).', tl: 'Sasakyan B, dahil ang sasakyang nasa kaliwa (A) ay dapat magbigay-daan sa sasakyang nasa kanan (B).' },
-      { id: 'D', en: 'The heavier or faster vehicle regardless of direction.', tl: 'Ang mas mabigat o mas mabilis na sasakyan anuman ang direksyon.' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -355,7 +344,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Vehicle B entering the rotonda, because it is coming from a straight boulevard.', tl: 'Sasakyan B na pumapasok sa rotonda dahil galing ito sa tuwid na kalsada.' },
       { id: 'B', en: 'Vehicle A, because vehicles already circulating inside the rotonda have priority over entering vehicles.', tl: 'Sasakyan A, dahil ang mga sasakyang umiikot na sa loob ng rotonda ang may priyoridad laban sa mga pumapasok pa lamang.' },
       { id: 'C', en: 'Both vehicles should stop completely inside the circle.', tl: 'Parehong dapat huminto nang tuluyan ang dalawang sasakyan sa loob ng rotonda.' },
-      { id: 'D', en: 'Whichever vehicle is on the outer lane.', tl: 'Alinmang sasakyan na nasa panlabas na linya.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -386,7 +374,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Overtaking is allowed only during daytime with clear visibility.', tl: 'Pinapayagan ang pag-overtake tuwing araw lamang kung malinaw ang daan.' },
       { id: 'B', en: 'It is strictly prohibited to cross the lines to overtake from either direction.', tl: 'Mahigpit na ipinagbabawal ang pagtawid sa linya upang mag-overtake mula sa magkabilang direksyon.' },
       { id: 'C', en: 'Only motorcycles may cross to pass slower vehicles.', tl: 'Mga motorsiklo lamang ang maaaring tumawid upang lumagpas sa mabagal na sasakyan.' },
-      { id: 'D', en: 'Reserved center lane for making U-turns anywhere along the highway.', tl: 'Nakalaang gitnang linya para sa pag-U-turn kahit saan sa highway.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -411,7 +398,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'At least 1 meter away.', tl: 'Hindi bababa sa 1 metro ang layo.' },
       { id: 'B', en: 'At least 4 meters away.', tl: 'Hindi bababa sa 4 na metro ang layo.' },
       { id: 'C', en: 'At least 10 meters away.', tl: 'Hindi bababa sa 10 metro ang layo.' },
-      { id: 'D', en: 'Parking directly beside a hydrant is allowed if the engine stays running.', tl: 'Pinapayagan sa tabi mismo ng hydrant basta nakabukas ang makina.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -442,7 +428,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Making a left turn into a side street.', tl: 'Pagliko pakaliwa sa isang kanto.' },
       { id: 'B', en: 'Making a 180-degree U-turn to travel in the opposite direction.', tl: 'Pag-ikot ng 180-degree (U-turn) upang bumalik sa kabilang direksyon.' },
       { id: 'C', en: 'Changing lanes to the right.', tl: 'Paglipat sa kanang linya.' },
-      { id: 'D', en: 'Slowing down before an intersection.', tl: 'Pagpapabagal bago ang interseksyon.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -473,7 +458,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'No Parking on both sides of the highway.', tl: 'Bawal pumarada sa magkabilang gilid ng highway.' },
       { id: 'B', en: 'No Overtaking — stay in your lane behind the vehicle ahead.', tl: 'Bawal Mag-Overtake — manatili sa iyong linya sa likod ng nauunang sasakyan.' },
       { id: 'C', en: 'Two-way traffic ends ahead.', tl: 'Nagtatapos ang two-way traffic sa unahan.' },
-      { id: 'D', en: 'Carpool lane only for vehicles with 2 or more passengers.', tl: 'Linya lamang para sa sasakyang may 2 o higit pang pasahero.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -498,7 +482,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Slam the brake pedal down as hard as possible immediately.', tl: 'Apakan nang napakalakas ang preno sa sandaling pumutok ito.' },
       { id: 'B', en: 'Grip the steering wheel firmly to keep straight, ease off the accelerator, let the vehicle slow down gradually, then pull onto the shoulder.', tl: 'Hawakan nang mahigpit ang manibela upang manatiling tuwid, bitawan ang silinyador, hayaang bumagal nang kusa, at dahan-dahang gumilid.' },
       { id: 'C', en: 'Turn the steering wheel sharply toward the shoulder right away.', tl: 'Kabigin agad nang mabilis ang manibela papunta sa gilid ng kalsada.' },
-      { id: 'D', en: 'Pull the handbrake all the way up immediately.', tl: 'Hilahin agad nang sagad ang handbrake.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -529,7 +512,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'You must drive at least 60 km/h at all times, even in heavy rain.', tl: 'Dapat kang magpatakbo nang hindi bababa sa 60 km/h kahit malakas ang ulan.' },
       { id: 'B', en: '60 km/h is the maximum legal speed under ideal road and weather conditions; drive slower if hazards exist.', tl: 'Ang 60 km/h ang pinakamataas na legal na bilis sa maayos na lagay ng daan; magpabagal kung may panganib o masamang panahon.' },
       { id: 'C', en: '60 kilometers remaining to the next city proper.', tl: '60 kilometro pa ang layo sa susunod na lungsod.' },
-      { id: 'D', en: 'Only applies to trucks and buses; sedans may go up to 80 km/h.', tl: 'Para lamang sa mga trak at bus; maaaring umabot sa 80 km/h ang mga kotse.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -554,7 +536,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Speed up and stay ahead of the ambulance so you do not delay it.', tl: 'Bilisan ang takbo at mauna sa ambulansya upang hindi ito maabala.' },
       { id: 'B', en: 'Immediately pull as close as safely possible to the right edge of the road and stop until it has passed.', tl: 'Gumilid agad nang ligtas sa pinakakanang bahagi ng kalsada at huminto hanggang sa makalagpas ito.' },
       { id: 'C', en: 'Stop immediately in the middle of the intersection.', tl: 'Huminto agad sa gitna mismo ng interseksyon.' },
-      { id: 'D', en: 'Follow closely behind the ambulance to beat traffic.', tl: 'Sumunod nang malapit sa likod ng ambulansya upang makaiwas sa trapiko.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -585,7 +566,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Speed up quickly to beat any approaching train.', tl: 'Bilisan ang takbo upang maunahan ang paparating na tren.' },
       { id: 'B', en: 'Slow down, look and listen both ways, stop at least 5 meters away if a train approaches, and never stop on the tracks.', tl: 'Magpabagal, tumingin at makinig sa magkabilang panig, huminto nang hindi bababa sa 5 metro kung may tren, at huwag huminto sa riles.' },
       { id: 'C', en: 'Drive around lowered crossing gates if the train looks far away.', tl: 'Umikot sa nakababang harang kung mukhang malayo pa ang tren.' },
-      { id: 'D', en: 'Switch to neutral while crossing the railway tracks.', tl: 'Mag-neutral habang tumatawid sa riles ng tren.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -614,7 +594,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: '0.08% BAC', tl: '0.08% BAC' },
       { id: 'B', en: '0.05% BAC', tl: '0.05% BAC' },
       { id: 'C', en: 'Above 0.00% BAC (zero-tolerance rule — any detectable alcohol is a violation).', tl: 'Higit sa 0.00% BAC (zero-tolerance — anumang bakas ng alak ay paglabag).' },
-      { id: 'D', en: '0.02% BAC during nighttime shifts only.', tl: '0.02% BAC sa panggabing biyahe lamang.' },
     ],
     correctOptionId: 'C',
     explanation: {
@@ -640,7 +619,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'A white cloth during daytime and hazard blinkers at night.', tl: 'Puting tela sa araw at hazard blinkers sa gabi.' },
       { id: 'B', en: 'A red flag (at least 30cm x 30cm) during the day, and a visible red light at night.', tl: 'Pulang bandila (hindi bababa sa 30cm x 30cm) sa araw, at maliwanag na pulang ilaw sa gabi.' },
       { id: 'C', en: 'No marker is needed as long as the truck travels below 40 km/h.', tl: 'Hindi na kailangan ng tanda basta mababa sa 40 km/h ang takbo.' },
-      { id: 'D', en: 'A yellow cardboard sign taped to the tailgate.', tl: 'Dilaw na karton na nakadikit sa tailgate.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -665,7 +643,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: '80 km/h', tl: '80 km/h' },
       { id: 'B', en: '50 km/h', tl: '50 km/h' },
       { id: 'C', en: '65 km/h', tl: '65 km/h' },
-      { id: 'D', en: '30 km/h', tl: '30 km/h' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -690,7 +667,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Anywhere a passenger waves or taps the roof, including the middle lane.', tl: 'Kahit saan pumara ang pasahero, kahit sa gitnang linya ng kalsada.' },
       { id: 'B', en: 'Only at designated Loading and Unloading zones, pulled cleanly parallel to the curb without obstructing traffic.', tl: 'Sa mga itinakdang Loading at Unloading zones lamang, nakagilid nang maayos sa bangketa nang hindi nakakaabala sa trapiko.' },
       { id: 'C', en: 'Directly on top of a pedestrian crosswalk while waiting for a green light.', tl: 'Sa ibabaw mismo ng pedestrian crosswalk habang naghihintay ng berdeng ilaw.' },
-      { id: 'D', en: 'Inside the curve of an intersection to shorten passenger walking distance.', tl: 'Sa kurbada mismo ng interseksyon.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -715,7 +691,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'It improves braking grip and only carries a verbal warning.', tl: 'Pinapaganda nito ang kapit ng preno at berbal na paalala lamang ang parusa.' },
       { id: 'B', en: 'It severely increases braking distance, risks brake/tire failure, damages roads/bridges, and incurs a 25% MVUC surcharge penalty.', tl: 'Lubhang pinahahaba nito ang distansya ng pagpreno, may panganib ng brake/tire failure, nakasisira ng tulay/kalsada, at may multang 25% ng MVUC.' },
       { id: 'C', en: 'It is allowed at night when DPWH weighbridges are less busy.', tl: 'Pinapayagan ito sa gabi kapag kakaunti ang sasakyan.' },
-      { id: 'D', en: 'Only the cargo owner is penalized; the driver bears no responsibility.', tl: 'Ang may-ari lamang ng kargamento ang may pananagutan.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -740,7 +715,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Mandatory installation of a calibrated, tamper-proof Road Speed Limiter.', tl: 'Sapilitang pagkakabit ng gumagana at hindi napapakialamang Road Speed Limiter.' },
       { id: 'B', en: 'Removal of side mirrors when entering narrow provincial towns.', tl: 'Pagtanggal ng side mirror kapag pumapasok sa makikipot na bayan.' },
       { id: 'C', en: 'Mandatory installation of dark-tinted windshields.', tl: 'Sapilitang paglalagay ng madilim na tint sa windshield.' },
-      { id: 'D', en: 'Exemption from expressway toll fees during peak hours.', tl: 'Libre sa bayad sa expressway tuwing rush hour.' },
     ],
     correctOptionId: 'A',
     explanation: {
@@ -765,7 +739,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Turn up the radio volume and open the driver’s window.', tl: 'Lakasan ang radyo at buksan ang bintana ng drayber.' },
       { id: 'B', en: 'Pull over at a safe rest area, stop the vehicle, and take a restorative nap or switch with a qualified reliever driver.', tl: 'Huminto sa ligtas na rest area, magpahinga/umidlip, o makipagpalitan sa kwalipikadong reliever driver.' },
       { id: 'C', en: 'Drive faster to reach the terminal earlier.', tl: 'Bilisan ang takbo upang mas maagang makarating sa terminal.' },
-      { id: 'D', en: 'Splash cold water on your face while continuing to drive.', tl: 'Maghilamos ng malamig na tubig habang patuloy na nagmamaneho.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -790,7 +763,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Repainting a private car without updating the OR/CR.', tl: 'Pagpapapintura ng pribadong kotse nang hindi nag-a-update ng OR/CR.' },
       { id: 'B', en: 'Operating a private vehicle for public hire without an LTFRB Certificate of Public Convenience (CPC), or operating a PUV outside its authorized route.', tl: 'Pagpapasada ng pribadong sasakyan nang walang prangkisa (CPC) mula sa LTFRB, o pagbiyahe ng PUV sa labas ng awtorisadong ruta.' },
       { id: 'C', en: 'Driving a commercial truck during rainy weather.', tl: 'Pagmamaneho ng trak kapag maulan.' },
-      { id: 'D', en: 'Using LED fog lamps on a jeepney.', tl: 'Paggamit ng LED fog lamps sa jeepney.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -821,7 +793,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Enter carefully if your cargo bay is empty.', tl: 'Pumasok nang maingat kung walang laman ang kargahan.' },
       { id: 'B', en: 'Do not enter; take an authorized alternate truck route regardless of whether the truck is loaded or empty.', tl: 'Huwag pumasok; dumaan sa awtorisadong ruta ng trak may karga man ito o wala.' },
       { id: 'C', en: 'Turn on hazard lights and drive below 20 km/h across the flyover.', tl: 'Buksan ang hazard lights at dumaan nang mas mababa sa 20 km/h sa flyover.' },
-      { id: 'D', en: 'Enter only if another truck is already ahead of you.', tl: 'Pumasok lamang kung may isa pang trak sa unahan mo.' },
     ],
     correctOptionId: 'B',
     explanation: {
@@ -846,7 +817,6 @@ export const LTO_QUESTIONS_PART_1: Question[] = [
       { id: 'A', en: 'Place the heaviest items at the very top of the stack for easier unloading.', tl: 'Ilagay ang pinakamabigat na karga sa pinakataas upang mas madaling ibaba.' },
       { id: 'B', en: 'Distribute weight evenly low over the axles, lash securely with rated straps/chains, and inspect tie-downs after the first 50 km.', tl: 'Ikalat nang pantay at mababa ang bigat sa ibabaw ng mga axle, itali nang mahigpit gamit ang tamang strap/kadena, at suriin muli pagkalipas ng unang 50 km.' },
       { id: 'C', en: 'Rely on cargo weight alone so straps are not required on flat highways.', tl: 'Umasa lamang sa bigat ng karga kaya hindi na kailangan ng tali sa patag na highway.' },
-      { id: 'D', en: 'Stack cargo higher than overhead electrical wires if a helper holds a pole.', tl: 'Itaas ang karga lampas sa kable ng kuryente basta may pahinanteng may tukod.' },
     ],
     correctOptionId: 'B',
     explanation: {
